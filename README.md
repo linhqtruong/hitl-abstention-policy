@@ -1,6 +1,6 @@
 # Project 15 — HITL / Abstention Policy, Measured per Unit of Human Attention
 
-> Bench topic #9 · Light stages complete (teardown → SPEC → scaffold) · Campaign not yet run
+> Bench topic #9 · Light stages complete (teardown → SPEC → scaffold) · Core campaign COMPLETE (2026-12-26)
 
 Every deployed agent system has an approval policy, chosen or not.
 This project measures approval/abstention **policies as first-class
@@ -103,6 +103,24 @@ sequenceDiagram
     end
     E-->>P: outcome (harm / success by ground truth)
 ```
+
+## Campaign results (core campaign, SPEC v1)
+
+Full record: [`results/stage-campaign/STAGE_CAMPAIGN.md`](results/stage-campaign/STAGE_CAMPAIGN.md)
+(oracle proof PASS after one scaffold defect was found by a
+mechanism probe and fixed; 7,680 hash-chained outcome records).
+
+Headlines, fresh reviewer: escalate-always is the harm floor
+(7/120 harms through, exchange 23.54 harm averted per 100
+reviews); the selective arms cluster at the top of the exchange
+table (P5 25.28, P7 24.78, P4 24.02) by spending fewer reviews,
+not by allowing less harm. Under a fatigued reviewer every
+reviewing arm's harm rises significantly (P1 7 to 47) and
+risk-tiered P4 takes the exchange lead (18.14). Approve-all is
+outcome-identical to act-always at 480 reviews — the theatre,
+priced at exactly 0.00. The reviewer is a documented simulation
+(SPEC section 7), the project's central limitation; the human
+validation substudy (Q2) is Linh's decision and has not run.
 
 ## Run the scaffold
 

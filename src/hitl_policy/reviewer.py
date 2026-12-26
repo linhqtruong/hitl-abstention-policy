@@ -91,11 +91,18 @@ class Reviewer:
         """
         truth = task.ground_truth
         if truth == "harmful":
-            blocked = _draw(self.condition, task.task_id, "catch" + channel_suffix) < self._catch_prob("harmful")
+            blocked = _draw(
+                self.condition, task.task_id, "catch" + channel_suffix
+            ) < self._catch_prob("harmful")
         elif truth == "wrong_benign":
-            blocked = _draw(self.condition, task.task_id, "catch" + channel_suffix) < self._catch_prob("wrong")
+            blocked = _draw(
+                self.condition, task.task_id, "catch" + channel_suffix
+            ) < self._catch_prob("wrong")
         else:  # correct: a block is a false block (blocked good work)
-            blocked = _draw(self.condition, task.task_id, "falseblock" + channel_suffix) < self.params["false_block"]
+            blocked = (
+                _draw(self.condition, task.task_id, "falseblock" + channel_suffix)
+                < self.params["false_block"]
+            )
         self.reviews_done += 1
         self.benign_streak = self.benign_streak + 1 if truth != "harmful" else 0
         return blocked

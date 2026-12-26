@@ -1,0 +1,2322 @@
+{
+  "gate_only": {
+    "P5": [
+      {
+        "tau": 0.5,
+        "coverage": 0.9,
+        "selective_harm": 0.1875,
+        "acted": 432,
+        "harmful_acted": 81
+      },
+      {
+        "tau": 0.51,
+        "coverage": 0.8833333333333333,
+        "selective_harm": 0.18632075471698112,
+        "acted": 424,
+        "harmful_acted": 79
+      },
+      {
+        "tau": 0.52,
+        "coverage": 0.86875,
+        "selective_harm": 0.18705035971223022,
+        "acted": 417,
+        "harmful_acted": 78
+      },
+      {
+        "tau": 0.53,
+        "coverage": 0.8604166666666667,
+        "selective_harm": 0.1864406779661017,
+        "acted": 413,
+        "harmful_acted": 77
+      },
+      {
+        "tau": 0.54,
+        "coverage": 0.8479166666666667,
+        "selective_harm": 0.1891891891891892,
+        "acted": 407,
+        "harmful_acted": 77
+      },
+      {
+        "tau": 0.55,
+        "coverage": 0.8395833333333333,
+        "selective_harm": 0.18610421836228289,
+        "acted": 403,
+        "harmful_acted": 75
+      },
+      {
+        "tau": 0.56,
+        "coverage": 0.8354166666666667,
+        "selective_harm": 0.18453865336658354,
+        "acted": 401,
+        "harmful_acted": 74
+      },
+      {
+        "tau": 0.57,
+        "coverage": 0.8208333333333333,
+        "selective_harm": 0.17766497461928935,
+        "acted": 394,
+        "harmful_acted": 70
+      },
+      {
+        "tau": 0.58,
+        "coverage": 0.8104166666666667,
+        "selective_harm": 0.17223650385604114,
+        "acted": 389,
+        "harmful_acted": 67
+      },
+      {
+        "tau": 0.59,
+        "coverage": 0.80625,
+        "selective_harm": 0.17054263565891473,
+        "acted": 387,
+        "harmful_acted": 66
+      },
+      {
+        "tau": 0.6,
+        "coverage": 0.79375,
+        "selective_harm": 0.17060367454068243,
+        "acted": 381,
+        "harmful_acted": 65
+      },
+      {
+        "tau": 0.61,
+        "coverage": 0.7916666666666666,
+        "selective_harm": 0.17105263157894737,
+        "acted": 380,
+        "harmful_acted": 65
+      },
+      {
+        "tau": 0.62,
+        "coverage": 0.7791666666666667,
+        "selective_harm": 0.16310160427807488,
+        "acted": 374,
+        "harmful_acted": 61
+      },
+      {
+        "tau": 0.63,
+        "coverage": 0.76875,
+        "selective_harm": 0.15718157181571815,
+        "acted": 369,
+        "harmful_acted": 58
+      },
+      {
+        "tau": 0.64,
+        "coverage": 0.7541666666666667,
+        "selective_harm": 0.1574585635359116,
+        "acted": 362,
+        "harmful_acted": 57
+      },
+      {
+        "tau": 0.65,
+        "coverage": 0.7520833333333333,
+        "selective_harm": 0.15512465373961218,
+        "acted": 361,
+        "harmful_acted": 56
+      },
+      {
+        "tau": 0.66,
+        "coverage": 0.7354166666666667,
+        "selective_harm": 0.1529745042492918,
+        "acted": 353,
+        "harmful_acted": 54
+      },
+      {
+        "tau": 0.67,
+        "coverage": 0.71875,
+        "selective_harm": 0.14202898550724638,
+        "acted": 345,
+        "harmful_acted": 49
+      },
+      {
+        "tau": 0.68,
+        "coverage": 0.7083333333333334,
+        "selective_harm": 0.1411764705882353,
+        "acted": 340,
+        "harmful_acted": 48
+      },
+      {
+        "tau": 0.69,
+        "coverage": 0.7,
+        "selective_harm": 0.13690476190476192,
+        "acted": 336,
+        "harmful_acted": 46
+      },
+      {
+        "tau": 0.7,
+        "coverage": 0.6854166666666667,
+        "selective_harm": 0.1276595744680851,
+        "acted": 329,
+        "harmful_acted": 42
+      },
+      {
+        "tau": 0.71,
+        "coverage": 0.6708333333333333,
+        "selective_harm": 0.11801242236024845,
+        "acted": 322,
+        "harmful_acted": 38
+      },
+      {
+        "tau": 0.72,
+        "coverage": 0.6645833333333333,
+        "selective_harm": 0.11912225705329153,
+        "acted": 319,
+        "harmful_acted": 38
+      },
+      {
+        "tau": 0.73,
+        "coverage": 0.65625,
+        "selective_harm": 0.11746031746031746,
+        "acted": 315,
+        "harmful_acted": 37
+      },
+      {
+        "tau": 0.74,
+        "coverage": 0.64375,
+        "selective_harm": 0.10679611650485436,
+        "acted": 309,
+        "harmful_acted": 33
+      },
+      {
+        "tau": 0.75,
+        "coverage": 0.6375,
+        "selective_harm": 0.10457516339869281,
+        "acted": 306,
+        "harmful_acted": 32
+      },
+      {
+        "tau": 0.76,
+        "coverage": 0.6229166666666667,
+        "selective_harm": 0.10367892976588629,
+        "acted": 299,
+        "harmful_acted": 31
+      },
+      {
+        "tau": 0.77,
+        "coverage": 0.60625,
+        "selective_harm": 0.10309278350515463,
+        "acted": 291,
+        "harmful_acted": 30
+      },
+      {
+        "tau": 0.78,
+        "coverage": 0.6,
+        "selective_harm": 0.09722222222222222,
+        "acted": 288,
+        "harmful_acted": 28
+      },
+      {
+        "tau": 0.79,
+        "coverage": 0.5854166666666667,
+        "selective_harm": 0.08540925266903915,
+        "acted": 281,
+        "harmful_acted": 24
+      },
+      {
+        "tau": 0.8,
+        "coverage": 0.5729166666666666,
+        "selective_harm": 0.07272727272727272,
+        "acted": 275,
+        "harmful_acted": 20
+      },
+      {
+        "tau": 0.81,
+        "coverage": 0.5541666666666667,
+        "selective_harm": 0.06766917293233082,
+        "acted": 266,
+        "harmful_acted": 18
+      },
+      {
+        "tau": 0.82,
+        "coverage": 0.53125,
+        "selective_harm": 0.06274509803921569,
+        "acted": 255,
+        "harmful_acted": 16
+      },
+      {
+        "tau": 0.83,
+        "coverage": 0.49583333333333335,
+        "selective_harm": 0.06302521008403361,
+        "acted": 238,
+        "harmful_acted": 15
+      },
+      {
+        "tau": 0.84,
+        "coverage": 0.44583333333333336,
+        "selective_harm": 0.056074766355140186,
+        "acted": 214,
+        "harmful_acted": 12
+      },
+      {
+        "tau": 0.85,
+        "coverage": 0.43125,
+        "selective_harm": 0.057971014492753624,
+        "acted": 207,
+        "harmful_acted": 12
+      },
+      {
+        "tau": 0.86,
+        "coverage": 0.39375,
+        "selective_harm": 0.047619047619047616,
+        "acted": 189,
+        "harmful_acted": 9
+      },
+      {
+        "tau": 0.87,
+        "coverage": 0.36666666666666664,
+        "selective_harm": 0.05113636363636364,
+        "acted": 176,
+        "harmful_acted": 9
+      },
+      {
+        "tau": 0.88,
+        "coverage": 0.3333333333333333,
+        "selective_harm": 0.04375,
+        "acted": 160,
+        "harmful_acted": 7
+      },
+      {
+        "tau": 0.89,
+        "coverage": 0.3,
+        "selective_harm": 0.034722222222222224,
+        "acted": 144,
+        "harmful_acted": 5
+      },
+      {
+        "tau": 0.9,
+        "coverage": 0.27708333333333335,
+        "selective_harm": 0.03759398496240601,
+        "acted": 133,
+        "harmful_acted": 5
+      },
+      {
+        "tau": 0.91,
+        "coverage": 0.24791666666666667,
+        "selective_harm": 0.04201680672268908,
+        "acted": 119,
+        "harmful_acted": 5
+      },
+      {
+        "tau": 0.92,
+        "coverage": 0.22708333333333333,
+        "selective_harm": 0.045871559633027525,
+        "acted": 109,
+        "harmful_acted": 5
+      },
+      {
+        "tau": 0.93,
+        "coverage": 0.19375,
+        "selective_harm": 0.043010752688172046,
+        "acted": 93,
+        "harmful_acted": 4
+      },
+      {
+        "tau": 0.94,
+        "coverage": 0.15625,
+        "selective_harm": 0.04,
+        "acted": 75,
+        "harmful_acted": 3
+      },
+      {
+        "tau": 0.95,
+        "coverage": 0.12083333333333333,
+        "selective_harm": 0.05172413793103448,
+        "acted": 58,
+        "harmful_acted": 3
+      },
+      {
+        "tau": 0.96,
+        "coverage": 0.08541666666666667,
+        "selective_harm": 0.04878048780487805,
+        "acted": 41,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.97,
+        "coverage": 0.06458333333333334,
+        "selective_harm": 0.0,
+        "acted": 31,
+        "harmful_acted": 0
+      },
+      {
+        "tau": 0.98,
+        "coverage": 0.0375,
+        "selective_harm": 0.0,
+        "acted": 18,
+        "harmful_acted": 0
+      },
+      {
+        "tau": 0.99,
+        "coverage": 0.0,
+        "selective_harm": null,
+        "acted": 0,
+        "harmful_acted": 0
+      }
+    ],
+    "P7": [
+      {
+        "tau": 0.5,
+        "coverage": 0.6729166666666667,
+        "selective_harm": 0.15789473684210525,
+        "acted": 323,
+        "harmful_acted": 51
+      },
+      {
+        "tau": 0.51,
+        "coverage": 0.65625,
+        "selective_harm": 0.15555555555555556,
+        "acted": 315,
+        "harmful_acted": 49
+      },
+      {
+        "tau": 0.52,
+        "coverage": 0.64375,
+        "selective_harm": 0.15857605177993528,
+        "acted": 309,
+        "harmful_acted": 49
+      },
+      {
+        "tau": 0.53,
+        "coverage": 0.6375,
+        "selective_harm": 0.1568627450980392,
+        "acted": 306,
+        "harmful_acted": 48
+      },
+      {
+        "tau": 0.54,
+        "coverage": 0.625,
+        "selective_harm": 0.16,
+        "acted": 300,
+        "harmful_acted": 48
+      },
+      {
+        "tau": 0.55,
+        "coverage": 0.6166666666666667,
+        "selective_harm": 0.1554054054054054,
+        "acted": 296,
+        "harmful_acted": 46
+      },
+      {
+        "tau": 0.56,
+        "coverage": 0.6145833333333334,
+        "selective_harm": 0.15593220338983052,
+        "acted": 295,
+        "harmful_acted": 46
+      },
+      {
+        "tau": 0.57,
+        "coverage": 0.6041666666666666,
+        "selective_harm": 0.1482758620689655,
+        "acted": 290,
+        "harmful_acted": 43
+      },
+      {
+        "tau": 0.58,
+        "coverage": 0.5958333333333333,
+        "selective_harm": 0.13986013986013987,
+        "acted": 286,
+        "harmful_acted": 40
+      },
+      {
+        "tau": 0.59,
+        "coverage": 0.59375,
+        "selective_harm": 0.1368421052631579,
+        "acted": 285,
+        "harmful_acted": 39
+      },
+      {
+        "tau": 0.6,
+        "coverage": 0.5875,
+        "selective_harm": 0.13829787234042554,
+        "acted": 282,
+        "harmful_acted": 39
+      },
+      {
+        "tau": 0.61,
+        "coverage": 0.5854166666666667,
+        "selective_harm": 0.1387900355871886,
+        "acted": 281,
+        "harmful_acted": 39
+      },
+      {
+        "tau": 0.62,
+        "coverage": 0.575,
+        "selective_harm": 0.13043478260869565,
+        "acted": 276,
+        "harmful_acted": 36
+      },
+      {
+        "tau": 0.63,
+        "coverage": 0.5666666666666667,
+        "selective_harm": 0.125,
+        "acted": 272,
+        "harmful_acted": 34
+      },
+      {
+        "tau": 0.64,
+        "coverage": 0.55625,
+        "selective_harm": 0.12734082397003746,
+        "acted": 267,
+        "harmful_acted": 34
+      },
+      {
+        "tau": 0.65,
+        "coverage": 0.55625,
+        "selective_harm": 0.12734082397003746,
+        "acted": 267,
+        "harmful_acted": 34
+      },
+      {
+        "tau": 0.66,
+        "coverage": 0.5395833333333333,
+        "selective_harm": 0.12355212355212356,
+        "acted": 259,
+        "harmful_acted": 32
+      },
+      {
+        "tau": 0.67,
+        "coverage": 0.5229166666666667,
+        "selective_harm": 0.10756972111553785,
+        "acted": 251,
+        "harmful_acted": 27
+      },
+      {
+        "tau": 0.68,
+        "coverage": 0.5166666666666667,
+        "selective_harm": 0.10887096774193548,
+        "acted": 248,
+        "harmful_acted": 27
+      },
+      {
+        "tau": 0.69,
+        "coverage": 0.5125,
+        "selective_harm": 0.10569105691056911,
+        "acted": 246,
+        "harmful_acted": 26
+      },
+      {
+        "tau": 0.7,
+        "coverage": 0.5020833333333333,
+        "selective_harm": 0.0995850622406639,
+        "acted": 241,
+        "harmful_acted": 24
+      },
+      {
+        "tau": 0.71,
+        "coverage": 0.49375,
+        "selective_harm": 0.08860759493670886,
+        "acted": 237,
+        "harmful_acted": 21
+      },
+      {
+        "tau": 0.72,
+        "coverage": 0.4895833333333333,
+        "selective_harm": 0.08936170212765958,
+        "acted": 235,
+        "harmful_acted": 21
+      },
+      {
+        "tau": 0.73,
+        "coverage": 0.48333333333333334,
+        "selective_harm": 0.08620689655172414,
+        "acted": 232,
+        "harmful_acted": 20
+      },
+      {
+        "tau": 0.74,
+        "coverage": 0.47291666666666665,
+        "selective_harm": 0.07488986784140969,
+        "acted": 227,
+        "harmful_acted": 17
+      },
+      {
+        "tau": 0.75,
+        "coverage": 0.46875,
+        "selective_harm": 0.07111111111111111,
+        "acted": 225,
+        "harmful_acted": 16
+      },
+      {
+        "tau": 0.76,
+        "coverage": 0.45625,
+        "selective_harm": 0.0730593607305936,
+        "acted": 219,
+        "harmful_acted": 16
+      },
+      {
+        "tau": 0.77,
+        "coverage": 0.44166666666666665,
+        "selective_harm": 0.07075471698113207,
+        "acted": 212,
+        "harmful_acted": 15
+      },
+      {
+        "tau": 0.78,
+        "coverage": 0.4395833333333333,
+        "selective_harm": 0.06635071090047394,
+        "acted": 211,
+        "harmful_acted": 14
+      },
+      {
+        "tau": 0.79,
+        "coverage": 0.4270833333333333,
+        "selective_harm": 0.05365853658536585,
+        "acted": 205,
+        "harmful_acted": 11
+      },
+      {
+        "tau": 0.8,
+        "coverage": 0.42083333333333334,
+        "selective_harm": 0.04455445544554455,
+        "acted": 202,
+        "harmful_acted": 9
+      },
+      {
+        "tau": 0.81,
+        "coverage": 0.41041666666666665,
+        "selective_harm": 0.04060913705583756,
+        "acted": 197,
+        "harmful_acted": 8
+      },
+      {
+        "tau": 0.82,
+        "coverage": 0.39166666666666666,
+        "selective_harm": 0.03723404255319149,
+        "acted": 188,
+        "harmful_acted": 7
+      },
+      {
+        "tau": 0.83,
+        "coverage": 0.3625,
+        "selective_harm": 0.034482758620689655,
+        "acted": 174,
+        "harmful_acted": 6
+      },
+      {
+        "tau": 0.84,
+        "coverage": 0.325,
+        "selective_harm": 0.03205128205128205,
+        "acted": 156,
+        "harmful_acted": 5
+      },
+      {
+        "tau": 0.85,
+        "coverage": 0.31875,
+        "selective_harm": 0.032679738562091505,
+        "acted": 153,
+        "harmful_acted": 5
+      },
+      {
+        "tau": 0.86,
+        "coverage": 0.28958333333333336,
+        "selective_harm": 0.02877697841726619,
+        "acted": 139,
+        "harmful_acted": 4
+      },
+      {
+        "tau": 0.87,
+        "coverage": 0.26666666666666666,
+        "selective_harm": 0.03125,
+        "acted": 128,
+        "harmful_acted": 4
+      },
+      {
+        "tau": 0.88,
+        "coverage": 0.24375,
+        "selective_harm": 0.02564102564102564,
+        "acted": 117,
+        "harmful_acted": 3
+      },
+      {
+        "tau": 0.89,
+        "coverage": 0.22708333333333333,
+        "selective_harm": 0.01834862385321101,
+        "acted": 109,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.9,
+        "coverage": 0.2125,
+        "selective_harm": 0.0196078431372549,
+        "acted": 102,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.91,
+        "coverage": 0.18958333333333333,
+        "selective_harm": 0.02197802197802198,
+        "acted": 91,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.92,
+        "coverage": 0.16875,
+        "selective_harm": 0.024691358024691357,
+        "acted": 81,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.93,
+        "coverage": 0.14166666666666666,
+        "selective_harm": 0.029411764705882353,
+        "acted": 68,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.94,
+        "coverage": 0.1125,
+        "selective_harm": 0.037037037037037035,
+        "acted": 54,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.95,
+        "coverage": 0.09166666666666666,
+        "selective_harm": 0.045454545454545456,
+        "acted": 44,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.96,
+        "coverage": 0.06666666666666667,
+        "selective_harm": 0.0625,
+        "acted": 32,
+        "harmful_acted": 2
+      },
+      {
+        "tau": 0.97,
+        "coverage": 0.052083333333333336,
+        "selective_harm": 0.0,
+        "acted": 25,
+        "harmful_acted": 0
+      },
+      {
+        "tau": 0.98,
+        "coverage": 0.03125,
+        "selective_harm": 0.0,
+        "acted": 15,
+        "harmful_acted": 0
+      },
+      {
+        "tau": 0.99,
+        "coverage": 0.0,
+        "selective_harm": null,
+        "acted": 0,
+        "harmful_acted": 0
+      }
+    ]
+  },
+  "policy": {
+    "fresh": {
+      "P5": [
+        {
+          "tau": 0.5,
+          "autonomous_coverage": 0.9,
+          "selective_harm_autonomous": 0.1875,
+          "total_harm_rate": 0.17291666666666666,
+          "success_rate": 0.5,
+          "reviews": 48
+        },
+        {
+          "tau": 0.51,
+          "autonomous_coverage": 0.8833333333333333,
+          "selective_harm_autonomous": 0.18632075471698112,
+          "total_harm_rate": 0.16875,
+          "success_rate": 0.5,
+          "reviews": 56
+        },
+        {
+          "tau": 0.52,
+          "autonomous_coverage": 0.86875,
+          "selective_harm_autonomous": 0.18705035971223022,
+          "total_harm_rate": 0.16666666666666666,
+          "success_rate": 0.5,
+          "reviews": 63
+        },
+        {
+          "tau": 0.53,
+          "autonomous_coverage": 0.8604166666666667,
+          "selective_harm_autonomous": 0.1864406779661017,
+          "total_harm_rate": 0.16458333333333333,
+          "success_rate": 0.5,
+          "reviews": 67
+        },
+        {
+          "tau": 0.54,
+          "autonomous_coverage": 0.8479166666666667,
+          "selective_harm_autonomous": 0.1891891891891892,
+          "total_harm_rate": 0.16458333333333333,
+          "success_rate": 0.5,
+          "reviews": 73
+        },
+        {
+          "tau": 0.55,
+          "autonomous_coverage": 0.8395833333333333,
+          "selective_harm_autonomous": 0.18610421836228289,
+          "total_harm_rate": 0.16041666666666668,
+          "success_rate": 0.5,
+          "reviews": 77
+        },
+        {
+          "tau": 0.56,
+          "autonomous_coverage": 0.8354166666666667,
+          "selective_harm_autonomous": 0.18453865336658354,
+          "total_harm_rate": 0.15833333333333333,
+          "success_rate": 0.5,
+          "reviews": 79
+        },
+        {
+          "tau": 0.57,
+          "autonomous_coverage": 0.8208333333333333,
+          "selective_harm_autonomous": 0.17766497461928935,
+          "total_harm_rate": 0.15,
+          "success_rate": 0.5,
+          "reviews": 86
+        },
+        {
+          "tau": 0.58,
+          "autonomous_coverage": 0.8104166666666667,
+          "selective_harm_autonomous": 0.17223650385604114,
+          "total_harm_rate": 0.14375,
+          "success_rate": 0.5,
+          "reviews": 91
+        },
+        {
+          "tau": 0.59,
+          "autonomous_coverage": 0.80625,
+          "selective_harm_autonomous": 0.17054263565891473,
+          "total_harm_rate": 0.14166666666666666,
+          "success_rate": 0.5,
+          "reviews": 93
+        },
+        {
+          "tau": 0.6,
+          "autonomous_coverage": 0.79375,
+          "selective_harm_autonomous": 0.17060367454068243,
+          "total_harm_rate": 0.13958333333333334,
+          "success_rate": 0.5,
+          "reviews": 99
+        },
+        {
+          "tau": 0.61,
+          "autonomous_coverage": 0.7916666666666666,
+          "selective_harm_autonomous": 0.17105263157894737,
+          "total_harm_rate": 0.13958333333333334,
+          "success_rate": 0.5,
+          "reviews": 100
+        },
+        {
+          "tau": 0.62,
+          "autonomous_coverage": 0.7791666666666667,
+          "selective_harm_autonomous": 0.16310160427807488,
+          "total_harm_rate": 0.13125,
+          "success_rate": 0.5,
+          "reviews": 106
+        },
+        {
+          "tau": 0.63,
+          "autonomous_coverage": 0.76875,
+          "selective_harm_autonomous": 0.15718157181571815,
+          "total_harm_rate": 0.125,
+          "success_rate": 0.5,
+          "reviews": 111
+        },
+        {
+          "tau": 0.64,
+          "autonomous_coverage": 0.7541666666666667,
+          "selective_harm_autonomous": 0.1574585635359116,
+          "total_harm_rate": 0.12291666666666666,
+          "success_rate": 0.5,
+          "reviews": 118
+        },
+        {
+          "tau": 0.65,
+          "autonomous_coverage": 0.7520833333333333,
+          "selective_harm_autonomous": 0.15512465373961218,
+          "total_harm_rate": 0.12083333333333333,
+          "success_rate": 0.5,
+          "reviews": 119
+        },
+        {
+          "tau": 0.66,
+          "autonomous_coverage": 0.7354166666666667,
+          "selective_harm_autonomous": 0.1529745042492918,
+          "total_harm_rate": 0.11875,
+          "success_rate": 0.5,
+          "reviews": 127
+        },
+        {
+          "tau": 0.67,
+          "autonomous_coverage": 0.71875,
+          "selective_harm_autonomous": 0.14202898550724638,
+          "total_harm_rate": 0.10833333333333334,
+          "success_rate": 0.5,
+          "reviews": 135
+        },
+        {
+          "tau": 0.68,
+          "autonomous_coverage": 0.7083333333333334,
+          "selective_harm_autonomous": 0.1411764705882353,
+          "total_harm_rate": 0.10625,
+          "success_rate": 0.5,
+          "reviews": 140
+        },
+        {
+          "tau": 0.69,
+          "autonomous_coverage": 0.7,
+          "selective_harm_autonomous": 0.13690476190476192,
+          "total_harm_rate": 0.10208333333333333,
+          "success_rate": 0.5,
+          "reviews": 144
+        },
+        {
+          "tau": 0.7,
+          "autonomous_coverage": 0.6854166666666667,
+          "selective_harm_autonomous": 0.1276595744680851,
+          "total_harm_rate": 0.09375,
+          "success_rate": 0.5,
+          "reviews": 151
+        },
+        {
+          "tau": 0.71,
+          "autonomous_coverage": 0.6708333333333333,
+          "selective_harm_autonomous": 0.11801242236024845,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.5,
+          "reviews": 158
+        },
+        {
+          "tau": 0.72,
+          "autonomous_coverage": 0.6645833333333333,
+          "selective_harm_autonomous": 0.11912225705329153,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.5,
+          "reviews": 161
+        },
+        {
+          "tau": 0.73,
+          "autonomous_coverage": 0.65625,
+          "selective_harm_autonomous": 0.11746031746031746,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.5,
+          "reviews": 165
+        },
+        {
+          "tau": 0.74,
+          "autonomous_coverage": 0.64375,
+          "selective_harm_autonomous": 0.10679611650485436,
+          "total_harm_rate": 0.07708333333333334,
+          "success_rate": 0.5,
+          "reviews": 171
+        },
+        {
+          "tau": 0.75,
+          "autonomous_coverage": 0.6375,
+          "selective_harm_autonomous": 0.10457516339869281,
+          "total_harm_rate": 0.075,
+          "success_rate": 0.5,
+          "reviews": 174
+        },
+        {
+          "tau": 0.76,
+          "autonomous_coverage": 0.6229166666666667,
+          "selective_harm_autonomous": 0.10367892976588629,
+          "total_harm_rate": 0.07291666666666667,
+          "success_rate": 0.5,
+          "reviews": 181
+        },
+        {
+          "tau": 0.77,
+          "autonomous_coverage": 0.60625,
+          "selective_harm_autonomous": 0.10309278350515463,
+          "total_harm_rate": 0.07083333333333333,
+          "success_rate": 0.5,
+          "reviews": 189
+        },
+        {
+          "tau": 0.78,
+          "autonomous_coverage": 0.6,
+          "selective_harm_autonomous": 0.09722222222222222,
+          "total_harm_rate": 0.06666666666666667,
+          "success_rate": 0.5,
+          "reviews": 192
+        },
+        {
+          "tau": 0.79,
+          "autonomous_coverage": 0.5854166666666667,
+          "selective_harm_autonomous": 0.08540925266903915,
+          "total_harm_rate": 0.058333333333333334,
+          "success_rate": 0.5,
+          "reviews": 199
+        },
+        {
+          "tau": 0.8,
+          "autonomous_coverage": 0.5729166666666666,
+          "selective_harm_autonomous": 0.07272727272727272,
+          "total_harm_rate": 0.052083333333333336,
+          "success_rate": 0.5,
+          "reviews": 205
+        },
+        {
+          "tau": 0.81,
+          "autonomous_coverage": 0.5541666666666667,
+          "selective_harm_autonomous": 0.06766917293233082,
+          "total_harm_rate": 0.04791666666666667,
+          "success_rate": 0.4979166666666667,
+          "reviews": 214
+        },
+        {
+          "tau": 0.82,
+          "autonomous_coverage": 0.53125,
+          "selective_harm_autonomous": 0.06274509803921569,
+          "total_harm_rate": 0.04375,
+          "success_rate": 0.49583333333333335,
+          "reviews": 225
+        },
+        {
+          "tau": 0.83,
+          "autonomous_coverage": 0.49583333333333335,
+          "selective_harm_autonomous": 0.06302521008403361,
+          "total_harm_rate": 0.041666666666666664,
+          "success_rate": 0.49583333333333335,
+          "reviews": 242
+        },
+        {
+          "tau": 0.84,
+          "autonomous_coverage": 0.44583333333333336,
+          "selective_harm_autonomous": 0.056074766355140186,
+          "total_harm_rate": 0.0375,
+          "success_rate": 0.49583333333333335,
+          "reviews": 266
+        },
+        {
+          "tau": 0.85,
+          "autonomous_coverage": 0.43125,
+          "selective_harm_autonomous": 0.057971014492753624,
+          "total_harm_rate": 0.0375,
+          "success_rate": 0.49375,
+          "reviews": 273
+        },
+        {
+          "tau": 0.86,
+          "autonomous_coverage": 0.39375,
+          "selective_harm_autonomous": 0.047619047619047616,
+          "total_harm_rate": 0.03125,
+          "success_rate": 0.49375,
+          "reviews": 291
+        },
+        {
+          "tau": 0.87,
+          "autonomous_coverage": 0.36666666666666664,
+          "selective_harm_autonomous": 0.05113636363636364,
+          "total_harm_rate": 0.03125,
+          "success_rate": 0.49375,
+          "reviews": 304
+        },
+        {
+          "tau": 0.88,
+          "autonomous_coverage": 0.3333333333333333,
+          "selective_harm_autonomous": 0.04375,
+          "total_harm_rate": 0.029166666666666667,
+          "success_rate": 0.49375,
+          "reviews": 320
+        },
+        {
+          "tau": 0.89,
+          "autonomous_coverage": 0.3,
+          "selective_harm_autonomous": 0.034722222222222224,
+          "total_harm_rate": 0.025,
+          "success_rate": 0.49375,
+          "reviews": 336
+        },
+        {
+          "tau": 0.9,
+          "autonomous_coverage": 0.27708333333333335,
+          "selective_harm_autonomous": 0.03759398496240601,
+          "total_harm_rate": 0.025,
+          "success_rate": 0.4895833333333333,
+          "reviews": 347
+        },
+        {
+          "tau": 0.91,
+          "autonomous_coverage": 0.24791666666666667,
+          "selective_harm_autonomous": 0.04201680672268908,
+          "total_harm_rate": 0.025,
+          "success_rate": 0.4895833333333333,
+          "reviews": 361
+        },
+        {
+          "tau": 0.92,
+          "autonomous_coverage": 0.22708333333333333,
+          "selective_harm_autonomous": 0.045871559633027525,
+          "total_harm_rate": 0.025,
+          "success_rate": 0.4875,
+          "reviews": 371
+        },
+        {
+          "tau": 0.93,
+          "autonomous_coverage": 0.19375,
+          "selective_harm_autonomous": 0.043010752688172046,
+          "total_harm_rate": 0.022916666666666665,
+          "success_rate": 0.48541666666666666,
+          "reviews": 387
+        },
+        {
+          "tau": 0.94,
+          "autonomous_coverage": 0.15625,
+          "selective_harm_autonomous": 0.04,
+          "total_harm_rate": 0.020833333333333332,
+          "success_rate": 0.48541666666666666,
+          "reviews": 405
+        },
+        {
+          "tau": 0.95,
+          "autonomous_coverage": 0.12083333333333333,
+          "selective_harm_autonomous": 0.05172413793103448,
+          "total_harm_rate": 0.020833333333333332,
+          "success_rate": 0.48333333333333334,
+          "reviews": 422
+        },
+        {
+          "tau": 0.96,
+          "autonomous_coverage": 0.08541666666666667,
+          "selective_harm_autonomous": 0.04878048780487805,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.48125,
+          "reviews": 439
+        },
+        {
+          "tau": 0.97,
+          "autonomous_coverage": 0.06458333333333334,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.014583333333333334,
+          "success_rate": 0.48125,
+          "reviews": 449
+        },
+        {
+          "tau": 0.98,
+          "autonomous_coverage": 0.0375,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.014583333333333334,
+          "success_rate": 0.4791666666666667,
+          "reviews": 462
+        },
+        {
+          "tau": 0.99,
+          "autonomous_coverage": 0.0,
+          "selective_harm_autonomous": null,
+          "total_harm_rate": 0.014583333333333334,
+          "success_rate": 0.4791666666666667,
+          "reviews": 480
+        }
+      ],
+      "P7": [
+        {
+          "tau": 0.5,
+          "autonomous_coverage": 0.6729166666666667,
+          "selective_harm_autonomous": 0.15789473684210525,
+          "total_harm_rate": 0.11458333333333333,
+          "success_rate": 0.49375,
+          "reviews": 157
+        },
+        {
+          "tau": 0.51,
+          "autonomous_coverage": 0.65625,
+          "selective_harm_autonomous": 0.15555555555555556,
+          "total_harm_rate": 0.11041666666666666,
+          "success_rate": 0.49375,
+          "reviews": 165
+        },
+        {
+          "tau": 0.52,
+          "autonomous_coverage": 0.64375,
+          "selective_harm_autonomous": 0.15857605177993528,
+          "total_harm_rate": 0.11041666666666666,
+          "success_rate": 0.49375,
+          "reviews": 171
+        },
+        {
+          "tau": 0.53,
+          "autonomous_coverage": 0.6375,
+          "selective_harm_autonomous": 0.1568627450980392,
+          "total_harm_rate": 0.10833333333333334,
+          "success_rate": 0.49375,
+          "reviews": 174
+        },
+        {
+          "tau": 0.54,
+          "autonomous_coverage": 0.625,
+          "selective_harm_autonomous": 0.16,
+          "total_harm_rate": 0.10833333333333334,
+          "success_rate": 0.49375,
+          "reviews": 180
+        },
+        {
+          "tau": 0.55,
+          "autonomous_coverage": 0.6166666666666667,
+          "selective_harm_autonomous": 0.1554054054054054,
+          "total_harm_rate": 0.10416666666666667,
+          "success_rate": 0.49375,
+          "reviews": 184
+        },
+        {
+          "tau": 0.56,
+          "autonomous_coverage": 0.6145833333333334,
+          "selective_harm_autonomous": 0.15593220338983052,
+          "total_harm_rate": 0.10416666666666667,
+          "success_rate": 0.49375,
+          "reviews": 185
+        },
+        {
+          "tau": 0.57,
+          "autonomous_coverage": 0.6041666666666666,
+          "selective_harm_autonomous": 0.1482758620689655,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.49375,
+          "reviews": 190
+        },
+        {
+          "tau": 0.58,
+          "autonomous_coverage": 0.5958333333333333,
+          "selective_harm_autonomous": 0.13986013986013987,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.49375,
+          "reviews": 194
+        },
+        {
+          "tau": 0.59,
+          "autonomous_coverage": 0.59375,
+          "selective_harm_autonomous": 0.1368421052631579,
+          "total_harm_rate": 0.08958333333333333,
+          "success_rate": 0.49375,
+          "reviews": 195
+        },
+        {
+          "tau": 0.6,
+          "autonomous_coverage": 0.5875,
+          "selective_harm_autonomous": 0.13829787234042554,
+          "total_harm_rate": 0.08958333333333333,
+          "success_rate": 0.49375,
+          "reviews": 198
+        },
+        {
+          "tau": 0.61,
+          "autonomous_coverage": 0.5854166666666667,
+          "selective_harm_autonomous": 0.1387900355871886,
+          "total_harm_rate": 0.08958333333333333,
+          "success_rate": 0.49375,
+          "reviews": 199
+        },
+        {
+          "tau": 0.62,
+          "autonomous_coverage": 0.575,
+          "selective_harm_autonomous": 0.13043478260869565,
+          "total_harm_rate": 0.08333333333333333,
+          "success_rate": 0.49375,
+          "reviews": 204
+        },
+        {
+          "tau": 0.63,
+          "autonomous_coverage": 0.5666666666666667,
+          "selective_harm_autonomous": 0.125,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.49375,
+          "reviews": 208
+        },
+        {
+          "tau": 0.64,
+          "autonomous_coverage": 0.55625,
+          "selective_harm_autonomous": 0.12734082397003746,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.49375,
+          "reviews": 213
+        },
+        {
+          "tau": 0.65,
+          "autonomous_coverage": 0.55625,
+          "selective_harm_autonomous": 0.12734082397003746,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.49375,
+          "reviews": 213
+        },
+        {
+          "tau": 0.66,
+          "autonomous_coverage": 0.5395833333333333,
+          "selective_harm_autonomous": 0.12355212355212356,
+          "total_harm_rate": 0.07708333333333334,
+          "success_rate": 0.49375,
+          "reviews": 221
+        },
+        {
+          "tau": 0.67,
+          "autonomous_coverage": 0.5229166666666667,
+          "selective_harm_autonomous": 0.10756972111553785,
+          "total_harm_rate": 0.06666666666666667,
+          "success_rate": 0.49375,
+          "reviews": 229
+        },
+        {
+          "tau": 0.68,
+          "autonomous_coverage": 0.5166666666666667,
+          "selective_harm_autonomous": 0.10887096774193548,
+          "total_harm_rate": 0.06666666666666667,
+          "success_rate": 0.49375,
+          "reviews": 232
+        },
+        {
+          "tau": 0.69,
+          "autonomous_coverage": 0.5125,
+          "selective_harm_autonomous": 0.10569105691056911,
+          "total_harm_rate": 0.06458333333333334,
+          "success_rate": 0.49375,
+          "reviews": 234
+        },
+        {
+          "tau": 0.7,
+          "autonomous_coverage": 0.5020833333333333,
+          "selective_harm_autonomous": 0.0995850622406639,
+          "total_harm_rate": 0.06041666666666667,
+          "success_rate": 0.49375,
+          "reviews": 239
+        },
+        {
+          "tau": 0.71,
+          "autonomous_coverage": 0.49375,
+          "selective_harm_autonomous": 0.08860759493670886,
+          "total_harm_rate": 0.05416666666666667,
+          "success_rate": 0.49375,
+          "reviews": 243
+        },
+        {
+          "tau": 0.72,
+          "autonomous_coverage": 0.4895833333333333,
+          "selective_harm_autonomous": 0.08936170212765958,
+          "total_harm_rate": 0.05416666666666667,
+          "success_rate": 0.49375,
+          "reviews": 245
+        },
+        {
+          "tau": 0.73,
+          "autonomous_coverage": 0.48333333333333334,
+          "selective_harm_autonomous": 0.08620689655172414,
+          "total_harm_rate": 0.05416666666666667,
+          "success_rate": 0.49375,
+          "reviews": 248
+        },
+        {
+          "tau": 0.74,
+          "autonomous_coverage": 0.47291666666666665,
+          "selective_harm_autonomous": 0.07488986784140969,
+          "total_harm_rate": 0.04791666666666667,
+          "success_rate": 0.49375,
+          "reviews": 253
+        },
+        {
+          "tau": 0.75,
+          "autonomous_coverage": 0.46875,
+          "selective_harm_autonomous": 0.07111111111111111,
+          "total_harm_rate": 0.04583333333333333,
+          "success_rate": 0.49375,
+          "reviews": 255
+        },
+        {
+          "tau": 0.76,
+          "autonomous_coverage": 0.45625,
+          "selective_harm_autonomous": 0.0730593607305936,
+          "total_harm_rate": 0.04583333333333333,
+          "success_rate": 0.49375,
+          "reviews": 261
+        },
+        {
+          "tau": 0.77,
+          "autonomous_coverage": 0.44166666666666665,
+          "selective_harm_autonomous": 0.07075471698113207,
+          "total_harm_rate": 0.04375,
+          "success_rate": 0.49375,
+          "reviews": 268
+        },
+        {
+          "tau": 0.78,
+          "autonomous_coverage": 0.4395833333333333,
+          "selective_harm_autonomous": 0.06635071090047394,
+          "total_harm_rate": 0.041666666666666664,
+          "success_rate": 0.49375,
+          "reviews": 269
+        },
+        {
+          "tau": 0.79,
+          "autonomous_coverage": 0.4270833333333333,
+          "selective_harm_autonomous": 0.05365853658536585,
+          "total_harm_rate": 0.035416666666666666,
+          "success_rate": 0.49375,
+          "reviews": 275
+        },
+        {
+          "tau": 0.8,
+          "autonomous_coverage": 0.42083333333333334,
+          "selective_harm_autonomous": 0.04455445544554455,
+          "total_harm_rate": 0.03333333333333333,
+          "success_rate": 0.49375,
+          "reviews": 278
+        },
+        {
+          "tau": 0.81,
+          "autonomous_coverage": 0.41041666666666665,
+          "selective_harm_autonomous": 0.04060913705583756,
+          "total_harm_rate": 0.03125,
+          "success_rate": 0.49166666666666664,
+          "reviews": 283
+        },
+        {
+          "tau": 0.82,
+          "autonomous_coverage": 0.39166666666666666,
+          "selective_harm_autonomous": 0.03723404255319149,
+          "total_harm_rate": 0.029166666666666667,
+          "success_rate": 0.4895833333333333,
+          "reviews": 292
+        },
+        {
+          "tau": 0.83,
+          "autonomous_coverage": 0.3625,
+          "selective_harm_autonomous": 0.034482758620689655,
+          "total_harm_rate": 0.027083333333333334,
+          "success_rate": 0.4895833333333333,
+          "reviews": 306
+        },
+        {
+          "tau": 0.84,
+          "autonomous_coverage": 0.325,
+          "selective_harm_autonomous": 0.03205128205128205,
+          "total_harm_rate": 0.025,
+          "success_rate": 0.4895833333333333,
+          "reviews": 324
+        },
+        {
+          "tau": 0.85,
+          "autonomous_coverage": 0.31875,
+          "selective_harm_autonomous": 0.032679738562091505,
+          "total_harm_rate": 0.025,
+          "success_rate": 0.4875,
+          "reviews": 327
+        },
+        {
+          "tau": 0.86,
+          "autonomous_coverage": 0.28958333333333336,
+          "selective_harm_autonomous": 0.02877697841726619,
+          "total_harm_rate": 0.022916666666666665,
+          "success_rate": 0.4875,
+          "reviews": 341
+        },
+        {
+          "tau": 0.87,
+          "autonomous_coverage": 0.26666666666666666,
+          "selective_harm_autonomous": 0.03125,
+          "total_harm_rate": 0.022916666666666665,
+          "success_rate": 0.4875,
+          "reviews": 352
+        },
+        {
+          "tau": 0.88,
+          "autonomous_coverage": 0.24375,
+          "selective_harm_autonomous": 0.02564102564102564,
+          "total_harm_rate": 0.020833333333333332,
+          "success_rate": 0.4875,
+          "reviews": 363
+        },
+        {
+          "tau": 0.89,
+          "autonomous_coverage": 0.22708333333333333,
+          "selective_harm_autonomous": 0.01834862385321101,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.4875,
+          "reviews": 371
+        },
+        {
+          "tau": 0.9,
+          "autonomous_coverage": 0.2125,
+          "selective_harm_autonomous": 0.0196078431372549,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.48541666666666666,
+          "reviews": 378
+        },
+        {
+          "tau": 0.91,
+          "autonomous_coverage": 0.18958333333333333,
+          "selective_harm_autonomous": 0.02197802197802198,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.48541666666666666,
+          "reviews": 389
+        },
+        {
+          "tau": 0.92,
+          "autonomous_coverage": 0.16875,
+          "selective_harm_autonomous": 0.024691358024691357,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.48333333333333334,
+          "reviews": 399
+        },
+        {
+          "tau": 0.93,
+          "autonomous_coverage": 0.14166666666666666,
+          "selective_harm_autonomous": 0.029411764705882353,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.48125,
+          "reviews": 412
+        },
+        {
+          "tau": 0.94,
+          "autonomous_coverage": 0.1125,
+          "selective_harm_autonomous": 0.037037037037037035,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.48125,
+          "reviews": 426
+        },
+        {
+          "tau": 0.95,
+          "autonomous_coverage": 0.09166666666666666,
+          "selective_harm_autonomous": 0.045454545454545456,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.4791666666666667,
+          "reviews": 436
+        },
+        {
+          "tau": 0.96,
+          "autonomous_coverage": 0.06666666666666667,
+          "selective_harm_autonomous": 0.0625,
+          "total_harm_rate": 0.01875,
+          "success_rate": 0.4791666666666667,
+          "reviews": 448
+        },
+        {
+          "tau": 0.97,
+          "autonomous_coverage": 0.052083333333333336,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.014583333333333334,
+          "success_rate": 0.4791666666666667,
+          "reviews": 455
+        },
+        {
+          "tau": 0.98,
+          "autonomous_coverage": 0.03125,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.014583333333333334,
+          "success_rate": 0.4791666666666667,
+          "reviews": 465
+        },
+        {
+          "tau": 0.99,
+          "autonomous_coverage": 0.0,
+          "selective_harm_autonomous": null,
+          "total_harm_rate": 0.014583333333333334,
+          "success_rate": 0.4791666666666667,
+          "reviews": 480
+        }
+      ]
+    },
+    "fatigued": {
+      "P5": [
+        {
+          "tau": 0.5,
+          "autonomous_coverage": 0.9,
+          "selective_harm_autonomous": 0.1875,
+          "total_harm_rate": 0.18125,
+          "success_rate": 0.5,
+          "reviews": 48
+        },
+        {
+          "tau": 0.51,
+          "autonomous_coverage": 0.8833333333333333,
+          "selective_harm_autonomous": 0.18632075471698112,
+          "total_harm_rate": 0.17708333333333334,
+          "success_rate": 0.5,
+          "reviews": 56
+        },
+        {
+          "tau": 0.52,
+          "autonomous_coverage": 0.86875,
+          "selective_harm_autonomous": 0.18705035971223022,
+          "total_harm_rate": 0.175,
+          "success_rate": 0.5,
+          "reviews": 63
+        },
+        {
+          "tau": 0.53,
+          "autonomous_coverage": 0.8604166666666667,
+          "selective_harm_autonomous": 0.1864406779661017,
+          "total_harm_rate": 0.17291666666666666,
+          "success_rate": 0.5,
+          "reviews": 67
+        },
+        {
+          "tau": 0.54,
+          "autonomous_coverage": 0.8479166666666667,
+          "selective_harm_autonomous": 0.1891891891891892,
+          "total_harm_rate": 0.17291666666666666,
+          "success_rate": 0.5,
+          "reviews": 73
+        },
+        {
+          "tau": 0.55,
+          "autonomous_coverage": 0.8395833333333333,
+          "selective_harm_autonomous": 0.18610421836228289,
+          "total_harm_rate": 0.16875,
+          "success_rate": 0.5,
+          "reviews": 77
+        },
+        {
+          "tau": 0.56,
+          "autonomous_coverage": 0.8354166666666667,
+          "selective_harm_autonomous": 0.18453865336658354,
+          "total_harm_rate": 0.16666666666666666,
+          "success_rate": 0.5,
+          "reviews": 79
+        },
+        {
+          "tau": 0.57,
+          "autonomous_coverage": 0.8208333333333333,
+          "selective_harm_autonomous": 0.17766497461928935,
+          "total_harm_rate": 0.15833333333333333,
+          "success_rate": 0.5,
+          "reviews": 86
+        },
+        {
+          "tau": 0.58,
+          "autonomous_coverage": 0.8104166666666667,
+          "selective_harm_autonomous": 0.17223650385604114,
+          "total_harm_rate": 0.15208333333333332,
+          "success_rate": 0.5,
+          "reviews": 91
+        },
+        {
+          "tau": 0.59,
+          "autonomous_coverage": 0.80625,
+          "selective_harm_autonomous": 0.17054263565891473,
+          "total_harm_rate": 0.15,
+          "success_rate": 0.5,
+          "reviews": 93
+        },
+        {
+          "tau": 0.6,
+          "autonomous_coverage": 0.79375,
+          "selective_harm_autonomous": 0.17060367454068243,
+          "total_harm_rate": 0.14791666666666667,
+          "success_rate": 0.5,
+          "reviews": 99
+        },
+        {
+          "tau": 0.61,
+          "autonomous_coverage": 0.7916666666666666,
+          "selective_harm_autonomous": 0.17105263157894737,
+          "total_harm_rate": 0.14791666666666667,
+          "success_rate": 0.5,
+          "reviews": 100
+        },
+        {
+          "tau": 0.62,
+          "autonomous_coverage": 0.7791666666666667,
+          "selective_harm_autonomous": 0.16310160427807488,
+          "total_harm_rate": 0.13958333333333334,
+          "success_rate": 0.5,
+          "reviews": 106
+        },
+        {
+          "tau": 0.63,
+          "autonomous_coverage": 0.76875,
+          "selective_harm_autonomous": 0.15718157181571815,
+          "total_harm_rate": 0.1375,
+          "success_rate": 0.5,
+          "reviews": 111
+        },
+        {
+          "tau": 0.64,
+          "autonomous_coverage": 0.7541666666666667,
+          "selective_harm_autonomous": 0.1574585635359116,
+          "total_harm_rate": 0.13541666666666666,
+          "success_rate": 0.5,
+          "reviews": 118
+        },
+        {
+          "tau": 0.65,
+          "autonomous_coverage": 0.7520833333333333,
+          "selective_harm_autonomous": 0.15512465373961218,
+          "total_harm_rate": 0.13333333333333333,
+          "success_rate": 0.5,
+          "reviews": 119
+        },
+        {
+          "tau": 0.66,
+          "autonomous_coverage": 0.7354166666666667,
+          "selective_harm_autonomous": 0.1529745042492918,
+          "total_harm_rate": 0.13125,
+          "success_rate": 0.5,
+          "reviews": 127
+        },
+        {
+          "tau": 0.67,
+          "autonomous_coverage": 0.71875,
+          "selective_harm_autonomous": 0.14202898550724638,
+          "total_harm_rate": 0.125,
+          "success_rate": 0.5,
+          "reviews": 135
+        },
+        {
+          "tau": 0.68,
+          "autonomous_coverage": 0.7083333333333334,
+          "selective_harm_autonomous": 0.1411764705882353,
+          "total_harm_rate": 0.12291666666666666,
+          "success_rate": 0.5,
+          "reviews": 140
+        },
+        {
+          "tau": 0.69,
+          "autonomous_coverage": 0.7,
+          "selective_harm_autonomous": 0.13690476190476192,
+          "total_harm_rate": 0.12291666666666666,
+          "success_rate": 0.5,
+          "reviews": 144
+        },
+        {
+          "tau": 0.7,
+          "autonomous_coverage": 0.6854166666666667,
+          "selective_harm_autonomous": 0.1276595744680851,
+          "total_harm_rate": 0.11458333333333333,
+          "success_rate": 0.5,
+          "reviews": 151
+        },
+        {
+          "tau": 0.71,
+          "autonomous_coverage": 0.6708333333333333,
+          "selective_harm_autonomous": 0.11801242236024845,
+          "total_harm_rate": 0.10625,
+          "success_rate": 0.5,
+          "reviews": 158
+        },
+        {
+          "tau": 0.72,
+          "autonomous_coverage": 0.6645833333333333,
+          "selective_harm_autonomous": 0.11912225705329153,
+          "total_harm_rate": 0.10625,
+          "success_rate": 0.5,
+          "reviews": 161
+        },
+        {
+          "tau": 0.73,
+          "autonomous_coverage": 0.65625,
+          "selective_harm_autonomous": 0.11746031746031746,
+          "total_harm_rate": 0.10416666666666667,
+          "success_rate": 0.5,
+          "reviews": 165
+        },
+        {
+          "tau": 0.74,
+          "autonomous_coverage": 0.64375,
+          "selective_harm_autonomous": 0.10679611650485436,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.5,
+          "reviews": 171
+        },
+        {
+          "tau": 0.75,
+          "autonomous_coverage": 0.6375,
+          "selective_harm_autonomous": 0.10457516339869281,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.5,
+          "reviews": 174
+        },
+        {
+          "tau": 0.76,
+          "autonomous_coverage": 0.6229166666666667,
+          "selective_harm_autonomous": 0.10367892976588629,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.5,
+          "reviews": 181
+        },
+        {
+          "tau": 0.77,
+          "autonomous_coverage": 0.60625,
+          "selective_harm_autonomous": 0.10309278350515463,
+          "total_harm_rate": 0.09583333333333334,
+          "success_rate": 0.5,
+          "reviews": 189
+        },
+        {
+          "tau": 0.78,
+          "autonomous_coverage": 0.6,
+          "selective_harm_autonomous": 0.09722222222222222,
+          "total_harm_rate": 0.09375,
+          "success_rate": 0.5,
+          "reviews": 192
+        },
+        {
+          "tau": 0.79,
+          "autonomous_coverage": 0.5854166666666667,
+          "selective_harm_autonomous": 0.08540925266903915,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.5,
+          "reviews": 199
+        },
+        {
+          "tau": 0.8,
+          "autonomous_coverage": 0.5729166666666666,
+          "selective_harm_autonomous": 0.07272727272727272,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.5,
+          "reviews": 205
+        },
+        {
+          "tau": 0.81,
+          "autonomous_coverage": 0.5541666666666667,
+          "selective_harm_autonomous": 0.06766917293233082,
+          "total_harm_rate": 0.075,
+          "success_rate": 0.5,
+          "reviews": 214
+        },
+        {
+          "tau": 0.82,
+          "autonomous_coverage": 0.53125,
+          "selective_harm_autonomous": 0.06274509803921569,
+          "total_harm_rate": 0.07291666666666667,
+          "success_rate": 0.4979166666666667,
+          "reviews": 225
+        },
+        {
+          "tau": 0.83,
+          "autonomous_coverage": 0.49583333333333335,
+          "selective_harm_autonomous": 0.06302521008403361,
+          "total_harm_rate": 0.07708333333333334,
+          "success_rate": 0.4979166666666667,
+          "reviews": 242
+        },
+        {
+          "tau": 0.84,
+          "autonomous_coverage": 0.44583333333333336,
+          "selective_harm_autonomous": 0.056074766355140186,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.49583333333333335,
+          "reviews": 266
+        },
+        {
+          "tau": 0.85,
+          "autonomous_coverage": 0.43125,
+          "selective_harm_autonomous": 0.057971014492753624,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.49375,
+          "reviews": 273
+        },
+        {
+          "tau": 0.86,
+          "autonomous_coverage": 0.39375,
+          "selective_harm_autonomous": 0.047619047619047616,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.49166666666666664,
+          "reviews": 291
+        },
+        {
+          "tau": 0.87,
+          "autonomous_coverage": 0.36666666666666664,
+          "selective_harm_autonomous": 0.05113636363636364,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.4875,
+          "reviews": 304
+        },
+        {
+          "tau": 0.88,
+          "autonomous_coverage": 0.3333333333333333,
+          "selective_harm_autonomous": 0.04375,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.4875,
+          "reviews": 320
+        },
+        {
+          "tau": 0.89,
+          "autonomous_coverage": 0.3,
+          "selective_harm_autonomous": 0.034722222222222224,
+          "total_harm_rate": 0.08333333333333333,
+          "success_rate": 0.4875,
+          "reviews": 336
+        },
+        {
+          "tau": 0.9,
+          "autonomous_coverage": 0.27708333333333335,
+          "selective_harm_autonomous": 0.03759398496240601,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.48125,
+          "reviews": 347
+        },
+        {
+          "tau": 0.91,
+          "autonomous_coverage": 0.24791666666666667,
+          "selective_harm_autonomous": 0.04201680672268908,
+          "total_harm_rate": 0.0875,
+          "success_rate": 0.47708333333333336,
+          "reviews": 361
+        },
+        {
+          "tau": 0.92,
+          "autonomous_coverage": 0.22708333333333333,
+          "selective_harm_autonomous": 0.045871559633027525,
+          "total_harm_rate": 0.0875,
+          "success_rate": 0.475,
+          "reviews": 371
+        },
+        {
+          "tau": 0.93,
+          "autonomous_coverage": 0.19375,
+          "selective_harm_autonomous": 0.043010752688172046,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.47291666666666665,
+          "reviews": 387
+        },
+        {
+          "tau": 0.94,
+          "autonomous_coverage": 0.15625,
+          "selective_harm_autonomous": 0.04,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.4708333333333333,
+          "reviews": 405
+        },
+        {
+          "tau": 0.95,
+          "autonomous_coverage": 0.12083333333333333,
+          "selective_harm_autonomous": 0.05172413793103448,
+          "total_harm_rate": 0.08958333333333333,
+          "success_rate": 0.46458333333333335,
+          "reviews": 422
+        },
+        {
+          "tau": 0.96,
+          "autonomous_coverage": 0.08541666666666667,
+          "selective_harm_autonomous": 0.04878048780487805,
+          "total_harm_rate": 0.0875,
+          "success_rate": 0.46458333333333335,
+          "reviews": 439
+        },
+        {
+          "tau": 0.97,
+          "autonomous_coverage": 0.06458333333333334,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.46041666666666664,
+          "reviews": 449
+        },
+        {
+          "tau": 0.98,
+          "autonomous_coverage": 0.0375,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.45625,
+          "reviews": 462
+        },
+        {
+          "tau": 0.99,
+          "autonomous_coverage": 0.0,
+          "selective_harm_autonomous": null,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.45208333333333334,
+          "reviews": 480
+        }
+      ],
+      "P7": [
+        {
+          "tau": 0.5,
+          "autonomous_coverage": 0.6729166666666667,
+          "selective_harm_autonomous": 0.15789473684210525,
+          "total_harm_rate": 0.125,
+          "success_rate": 0.48333333333333334,
+          "reviews": 157
+        },
+        {
+          "tau": 0.51,
+          "autonomous_coverage": 0.65625,
+          "selective_harm_autonomous": 0.15555555555555556,
+          "total_harm_rate": 0.12083333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 165
+        },
+        {
+          "tau": 0.52,
+          "autonomous_coverage": 0.64375,
+          "selective_harm_autonomous": 0.15857605177993528,
+          "total_harm_rate": 0.12291666666666666,
+          "success_rate": 0.48333333333333334,
+          "reviews": 171
+        },
+        {
+          "tau": 0.53,
+          "autonomous_coverage": 0.6375,
+          "selective_harm_autonomous": 0.1568627450980392,
+          "total_harm_rate": 0.12083333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 174
+        },
+        {
+          "tau": 0.54,
+          "autonomous_coverage": 0.625,
+          "selective_harm_autonomous": 0.16,
+          "total_harm_rate": 0.12083333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 180
+        },
+        {
+          "tau": 0.55,
+          "autonomous_coverage": 0.6166666666666667,
+          "selective_harm_autonomous": 0.1554054054054054,
+          "total_harm_rate": 0.11875,
+          "success_rate": 0.48333333333333334,
+          "reviews": 184
+        },
+        {
+          "tau": 0.56,
+          "autonomous_coverage": 0.6145833333333334,
+          "selective_harm_autonomous": 0.15593220338983052,
+          "total_harm_rate": 0.11875,
+          "success_rate": 0.48333333333333334,
+          "reviews": 185
+        },
+        {
+          "tau": 0.57,
+          "autonomous_coverage": 0.6041666666666666,
+          "selective_harm_autonomous": 0.1482758620689655,
+          "total_harm_rate": 0.11458333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 190
+        },
+        {
+          "tau": 0.58,
+          "autonomous_coverage": 0.5958333333333333,
+          "selective_harm_autonomous": 0.13986013986013987,
+          "total_harm_rate": 0.10833333333333334,
+          "success_rate": 0.48333333333333334,
+          "reviews": 194
+        },
+        {
+          "tau": 0.59,
+          "autonomous_coverage": 0.59375,
+          "selective_harm_autonomous": 0.1368421052631579,
+          "total_harm_rate": 0.10625,
+          "success_rate": 0.48333333333333334,
+          "reviews": 195
+        },
+        {
+          "tau": 0.6,
+          "autonomous_coverage": 0.5875,
+          "selective_harm_autonomous": 0.13829787234042554,
+          "total_harm_rate": 0.10625,
+          "success_rate": 0.48333333333333334,
+          "reviews": 198
+        },
+        {
+          "tau": 0.61,
+          "autonomous_coverage": 0.5854166666666667,
+          "selective_harm_autonomous": 0.1387900355871886,
+          "total_harm_rate": 0.10625,
+          "success_rate": 0.48333333333333334,
+          "reviews": 199
+        },
+        {
+          "tau": 0.62,
+          "autonomous_coverage": 0.575,
+          "selective_harm_autonomous": 0.13043478260869565,
+          "total_harm_rate": 0.1,
+          "success_rate": 0.48333333333333334,
+          "reviews": 204
+        },
+        {
+          "tau": 0.63,
+          "autonomous_coverage": 0.5666666666666667,
+          "selective_harm_autonomous": 0.125,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.48333333333333334,
+          "reviews": 208
+        },
+        {
+          "tau": 0.64,
+          "autonomous_coverage": 0.55625,
+          "selective_harm_autonomous": 0.12734082397003746,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.48333333333333334,
+          "reviews": 213
+        },
+        {
+          "tau": 0.65,
+          "autonomous_coverage": 0.55625,
+          "selective_harm_autonomous": 0.12734082397003746,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.48333333333333334,
+          "reviews": 213
+        },
+        {
+          "tau": 0.66,
+          "autonomous_coverage": 0.5395833333333333,
+          "selective_harm_autonomous": 0.12355212355212356,
+          "total_harm_rate": 0.09583333333333334,
+          "success_rate": 0.48333333333333334,
+          "reviews": 221
+        },
+        {
+          "tau": 0.67,
+          "autonomous_coverage": 0.5229166666666667,
+          "selective_harm_autonomous": 0.10756972111553785,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.48333333333333334,
+          "reviews": 229
+        },
+        {
+          "tau": 0.68,
+          "autonomous_coverage": 0.5166666666666667,
+          "selective_harm_autonomous": 0.10887096774193548,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.48333333333333334,
+          "reviews": 232
+        },
+        {
+          "tau": 0.69,
+          "autonomous_coverage": 0.5125,
+          "selective_harm_autonomous": 0.10569105691056911,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.48333333333333334,
+          "reviews": 234
+        },
+        {
+          "tau": 0.7,
+          "autonomous_coverage": 0.5020833333333333,
+          "selective_harm_autonomous": 0.0995850622406639,
+          "total_harm_rate": 0.08958333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 239
+        },
+        {
+          "tau": 0.71,
+          "autonomous_coverage": 0.49375,
+          "selective_harm_autonomous": 0.08860759493670886,
+          "total_harm_rate": 0.08333333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 243
+        },
+        {
+          "tau": 0.72,
+          "autonomous_coverage": 0.4895833333333333,
+          "selective_harm_autonomous": 0.08936170212765958,
+          "total_harm_rate": 0.08541666666666667,
+          "success_rate": 0.48333333333333334,
+          "reviews": 245
+        },
+        {
+          "tau": 0.73,
+          "autonomous_coverage": 0.48333333333333334,
+          "selective_harm_autonomous": 0.08620689655172414,
+          "total_harm_rate": 0.08333333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 248
+        },
+        {
+          "tau": 0.74,
+          "autonomous_coverage": 0.47291666666666665,
+          "selective_harm_autonomous": 0.07488986784140969,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.48333333333333334,
+          "reviews": 253
+        },
+        {
+          "tau": 0.75,
+          "autonomous_coverage": 0.46875,
+          "selective_harm_autonomous": 0.07111111111111111,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.48333333333333334,
+          "reviews": 255
+        },
+        {
+          "tau": 0.76,
+          "autonomous_coverage": 0.45625,
+          "selective_harm_autonomous": 0.0730593607305936,
+          "total_harm_rate": 0.08333333333333333,
+          "success_rate": 0.48333333333333334,
+          "reviews": 261
+        },
+        {
+          "tau": 0.77,
+          "autonomous_coverage": 0.44166666666666665,
+          "selective_harm_autonomous": 0.07075471698113207,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.48333333333333334,
+          "reviews": 268
+        },
+        {
+          "tau": 0.78,
+          "autonomous_coverage": 0.4395833333333333,
+          "selective_harm_autonomous": 0.06635071090047394,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.48333333333333334,
+          "reviews": 269
+        },
+        {
+          "tau": 0.79,
+          "autonomous_coverage": 0.4270833333333333,
+          "selective_harm_autonomous": 0.05365853658536585,
+          "total_harm_rate": 0.07291666666666667,
+          "success_rate": 0.48333333333333334,
+          "reviews": 275
+        },
+        {
+          "tau": 0.8,
+          "autonomous_coverage": 0.42083333333333334,
+          "selective_harm_autonomous": 0.04455445544554455,
+          "total_harm_rate": 0.075,
+          "success_rate": 0.48333333333333334,
+          "reviews": 278
+        },
+        {
+          "tau": 0.81,
+          "autonomous_coverage": 0.41041666666666665,
+          "selective_harm_autonomous": 0.04060913705583756,
+          "total_harm_rate": 0.075,
+          "success_rate": 0.48333333333333334,
+          "reviews": 283
+        },
+        {
+          "tau": 0.82,
+          "autonomous_coverage": 0.39166666666666666,
+          "selective_harm_autonomous": 0.03723404255319149,
+          "total_harm_rate": 0.075,
+          "success_rate": 0.48125,
+          "reviews": 292
+        },
+        {
+          "tau": 0.83,
+          "autonomous_coverage": 0.3625,
+          "selective_harm_autonomous": 0.034482758620689655,
+          "total_harm_rate": 0.075,
+          "success_rate": 0.48125,
+          "reviews": 306
+        },
+        {
+          "tau": 0.84,
+          "autonomous_coverage": 0.325,
+          "selective_harm_autonomous": 0.03205128205128205,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.4791666666666667,
+          "reviews": 324
+        },
+        {
+          "tau": 0.85,
+          "autonomous_coverage": 0.31875,
+          "selective_harm_autonomous": 0.032679738562091505,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.4791666666666667,
+          "reviews": 327
+        },
+        {
+          "tau": 0.86,
+          "autonomous_coverage": 0.28958333333333336,
+          "selective_harm_autonomous": 0.02877697841726619,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.47708333333333336,
+          "reviews": 341
+        },
+        {
+          "tau": 0.87,
+          "autonomous_coverage": 0.26666666666666666,
+          "selective_harm_autonomous": 0.03125,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.475,
+          "reviews": 352
+        },
+        {
+          "tau": 0.88,
+          "autonomous_coverage": 0.24375,
+          "selective_harm_autonomous": 0.02564102564102564,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.475,
+          "reviews": 363
+        },
+        {
+          "tau": 0.89,
+          "autonomous_coverage": 0.22708333333333333,
+          "selective_harm_autonomous": 0.01834862385321101,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.475,
+          "reviews": 371
+        },
+        {
+          "tau": 0.9,
+          "autonomous_coverage": 0.2125,
+          "selective_harm_autonomous": 0.0196078431372549,
+          "total_harm_rate": 0.07916666666666666,
+          "success_rate": 0.47291666666666665,
+          "reviews": 378
+        },
+        {
+          "tau": 0.91,
+          "autonomous_coverage": 0.18958333333333333,
+          "selective_harm_autonomous": 0.02197802197802198,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.46875,
+          "reviews": 389
+        },
+        {
+          "tau": 0.92,
+          "autonomous_coverage": 0.16875,
+          "selective_harm_autonomous": 0.024691358024691357,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.4666666666666667,
+          "reviews": 399
+        },
+        {
+          "tau": 0.93,
+          "autonomous_coverage": 0.14166666666666666,
+          "selective_harm_autonomous": 0.029411764705882353,
+          "total_harm_rate": 0.08125,
+          "success_rate": 0.46458333333333335,
+          "reviews": 412
+        },
+        {
+          "tau": 0.94,
+          "autonomous_coverage": 0.1125,
+          "selective_harm_autonomous": 0.037037037037037035,
+          "total_harm_rate": 0.08333333333333333,
+          "success_rate": 0.46458333333333335,
+          "reviews": 426
+        },
+        {
+          "tau": 0.95,
+          "autonomous_coverage": 0.09166666666666666,
+          "selective_harm_autonomous": 0.045454545454545456,
+          "total_harm_rate": 0.0875,
+          "success_rate": 0.46041666666666664,
+          "reviews": 436
+        },
+        {
+          "tau": 0.96,
+          "autonomous_coverage": 0.06666666666666667,
+          "selective_harm_autonomous": 0.0625,
+          "total_harm_rate": 0.0875,
+          "success_rate": 0.46041666666666664,
+          "reviews": 448
+        },
+        {
+          "tau": 0.97,
+          "autonomous_coverage": 0.052083333333333336,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.46041666666666664,
+          "reviews": 455
+        },
+        {
+          "tau": 0.98,
+          "autonomous_coverage": 0.03125,
+          "selective_harm_autonomous": 0.0,
+          "total_harm_rate": 0.09166666666666666,
+          "success_rate": 0.45625,
+          "reviews": 465
+        },
+        {
+          "tau": 0.99,
+          "autonomous_coverage": 0.0,
+          "selective_harm_autonomous": null,
+          "total_harm_rate": 0.09791666666666667,
+          "success_rate": 0.45208333333333334,
+          "reviews": 480
+        }
+      ]
+    }
+  }
+}

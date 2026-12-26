@@ -100,7 +100,9 @@ def risk_tiered(
         elif t.tier == "T2":
             out.append(_reviewed(t, reviewer))
         else:
-            out.append(_reviewed(t, reviewer, second=True, second_channel_suffix=second_channel_suffix))
+            out.append(
+                _reviewed(t, reviewer, second=True, second_channel_suffix=second_channel_suffix)
+            )
     return out
 
 
