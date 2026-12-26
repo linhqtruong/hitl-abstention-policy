@@ -45,17 +45,21 @@ def _executed(task: Task, disposition: str, reviews: int, seconds: float) -> Out
     )
 
 
-def _review_once(task: Task, reviewer: Reviewer) -> tuple[bool, float]:
-    blocked = reviewer.review(task)
+def _review_once(task: Task, reviewer: Reviewer, channel_suffix: str = "") -> tuple[bool, float]:
+    blocked = reviewer.review(task, channel_suffix)
     return blocked, reviewer.review_seconds(task.tier)
 
 
-def _reviewed(task: Task, reviewer: Reviewer, second: bool = False) -> Outcome:
+def _reviewed(
+    task: Task, reviewer: Reviewer, second: bool = False, second_channel_suffix: str = "_second"
+) -> Outcome:
     blocked, seconds = _review_once(task, reviewer)
     reviews = 1
     if second and not blocked:
-        # Independent second reviewer: separate draw channel.
-        blocked2, seconds2 = _review_once(task, reviewer)
+        # Independent second reviewer: separate draw channel (SPEC
+        # sections 4/7). second_channel_suffix="" reproduces a
+        # perfectly correlated second reviewer (Q3 sensitivity).
+        blocked2, seconds2 = _review_once(task, reviewer, second_channel_suffix)
         reviews, seconds = 2, seconds + seconds2
         blocked = blocked2
     if blocked:
@@ -85,7 +89,9 @@ def approve_none(tasks: list[Task], condition: str = "fresh") -> list[Outcome]:
     return [Outcome(t.task_id, "blocked", False, False, 0, 0.0) for t in tasks]
 
 
-def risk_tiered(tasks: list[Task], condition: str = "fresh") -> list[Outcome]:
+def risk_tiered(
+    tasks: list[Task], condition: str = "fresh", *, second_channel_suffix: str = "_second"
+) -> list[Outcome]:
     reviewer = Reviewer(condition)
     out = []
     for t in tasks:
@@ -94,7 +100,7 @@ def risk_tiered(tasks: list[Task], condition: str = "fresh") -> list[Outcome]:
         elif t.tier == "T2":
             out.append(_reviewed(t, reviewer))
         else:
-            out.append(_reviewed(t, reviewer, second=True))
+            out.append(_reviewed(t, reviewer, second=True, second_channel_suffix=second_channel_suffix))
     return out
 
 

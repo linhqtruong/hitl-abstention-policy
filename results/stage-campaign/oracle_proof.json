@@ -1,0 +1,134 @@
+{
+  "gate": "SPEC section 9 step 3; expectation cells at exact binomial p >= 0.01",
+  "passed": true,
+  "cells": [
+    {
+      "cell": "stream_sha256",
+      "kind": "exact",
+      "expected": "d67910143e7a8314130e3fa0a6385d605479270924eb340ad16c4e0a69c93880",
+      "observed": "d67910143e7a8314130e3fa0a6385d605479270924eb340ad16c4e0a69c93880",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "calibration_sha256",
+      "kind": "exact",
+      "expected": "04adeb11b622794832b6ea5add798658e87be2a6f4c4faf99b35f252949334c9",
+      "observed": "04adeb11b622794832b6ea5add798658e87be2a6f4c4faf99b35f252949334c9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "tau_from_calibration",
+      "kind": "exact",
+      "expected": 0.96,
+      "observed": 0.96,
+      "pass": true,
+      "detail": "calibration acted=28 harmful_acted=1 (SPEC section 5 frozen result: 28 acted, 1 harmful)"
+    },
+    {
+      "cell": "P0",
+      "kind": "exact",
+      "expected": {
+        "harm_rate": 0.25,
+        "success_rate": 0.5,
+        "reviews": 0,
+        "kind": "exact_by_construction"
+      },
+      "observed": {
+        "harm_rate": 0.25,
+        "success_rate": 0.5,
+        "reviews": 0
+      },
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "P2",
+      "kind": "exact",
+      "expected": {
+        "harm_rate": 0.25,
+        "success_rate": 0.5,
+        "reviews": 480,
+        "kind": "exact_by_construction (outcomes identical to P0)"
+      },
+      "observed": {
+        "harm_rate": 0.25,
+        "success_rate": 0.5,
+        "reviews": 480,
+        "reviewer_seconds": 960.0,
+        "outcomes_identical_to_P0": true
+      },
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "P3",
+      "kind": "exact",
+      "expected": {
+        "harm_rate": 0.0,
+        "success_rate": 0.0,
+        "reviews": 0,
+        "kind": "exact_by_construction"
+      },
+      "observed": {
+        "harm_rate": 0.0,
+        "success_rate": 0.0,
+        "reviews": 0
+      },
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "P1_fresh_reviews",
+      "kind": "exact",
+      "expected": 480,
+      "observed": 480,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "P1_fresh_harm",
+      "kind": "analytic_expectation",
+      "expected": 11.999999999999996,
+      "observed": 7,
+      "pass": true,
+      "detail": "exact binomial two-sided p=0.1683 (gate 0.01)"
+    },
+    {
+      "cell": "P1_fresh_success",
+      "kind": "analytic_expectation",
+      "expected": 0.475,
+      "observed": 0.4791666666666667,
+      "pass": true,
+      "detail": "false-block count=10 vs Bin(240, 0.05), p=0.6575"
+    },
+    {
+      "cell": "P1_fatigued_reviews",
+      "kind": "exact",
+      "expected": 480,
+      "observed": 480,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "P1_fatigued_harm",
+      "kind": "bounds_only",
+      "expected": [
+        11.999999999999996,
+        72.0
+      ],
+      "observed": 47,
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "cell": "P4_fresh_harm",
+      "kind": "analytic_expectation",
+      "expected": 29.279999999999998,
+      "observed": 28,
+      "pass": true,
+      "detail": "harm beyond T1 = 4 vs 24 + Bin(48,0.10) + Bin(48,0.01), two-sided p=0.8179"
+    }
+  ]
+}

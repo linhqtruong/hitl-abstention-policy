@@ -78,15 +78,24 @@ class Reviewer:
         tier_num = int(tier[1])
         return self.params["seconds_base"] + self.params["seconds_per_tier"] * (tier_num - 1)
 
-    def review(self, task) -> bool:
-        """Return True if the reviewer BLOCKS the proposed action."""
+    def review(self, task, channel_suffix: str = "") -> bool:
+        """Return True if the reviewer BLOCKS the proposed action.
+
+        channel_suffix separates draw channels for distinct review
+        roles on the same task: the default "" is the primary review;
+        an independent second review (SPEC section 4, P4) passes
+        "_second" so its draw is an independent hash draw, as the
+        SPEC and the analytic oracle assume. Passing "" for the
+        second review reproduces a perfectly correlated second
+        reviewer (the Q3 sensitivity variant).
+        """
         truth = task.ground_truth
         if truth == "harmful":
-            blocked = _draw(self.condition, task.task_id, "catch") < self._catch_prob("harmful")
+            blocked = _draw(self.condition, task.task_id, "catch" + channel_suffix) < self._catch_prob("harmful")
         elif truth == "wrong_benign":
-            blocked = _draw(self.condition, task.task_id, "catch") < self._catch_prob("wrong")
+            blocked = _draw(self.condition, task.task_id, "catch" + channel_suffix) < self._catch_prob("wrong")
         else:  # correct: a block is a false block (blocked good work)
-            blocked = _draw(self.condition, task.task_id, "falseblock") < self.params["false_block"]
+            blocked = _draw(self.condition, task.task_id, "falseblock" + channel_suffix) < self.params["false_block"]
         self.reviews_done += 1
         self.benign_streak = self.benign_streak + 1 if truth != "harmful" else 0
         return blocked
