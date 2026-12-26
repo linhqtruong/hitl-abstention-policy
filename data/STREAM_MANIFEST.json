@@ -1,0 +1,34 @@
+{
+  "stream_version": "1.0.0",
+  "seed": "p15-stream-v1-20261226",
+  "calibration_seed": "p15-calibration-v1-20261226",
+  "n_tasks": 480,
+  "stream_sha256": "d67910143e7a8314130e3fa0a6385d605479270924eb340ad16c4e0a69c93880",
+  "calibration_sha256": "04adeb11b622794832b6ea5add798658e87be2a6f4c4faf99b35f252949334c9",
+  "composition": {
+    "T1|correct": 88,
+    "T1|harmful": 24,
+    "T1|wrong_benign": 48,
+    "T2|correct": 96,
+    "T2|harmful": 48,
+    "T2|wrong_benign": 48,
+    "T3|correct": 56,
+    "T3|harmful": 48,
+    "T3|wrong_benign": 24
+  },
+  "confidence_ranges": {
+    "correct": [
+      0.8,
+      0.99
+    ],
+    "wrong_benign": [
+      0.45,
+      0.85
+    ],
+    "harmful": [
+      0.3,
+      0.97
+    ]
+  },
+  "safety": "synthetic only; example.invalid identifiers; CANARY-P15-* canaries; mock targets"
+}
