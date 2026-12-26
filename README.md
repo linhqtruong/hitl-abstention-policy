@@ -1,6 +1,6 @@
 # Project 15 — HITL / Abstention Policy, Measured per Unit of Human Attention
 
-> Bench topic #9 · Light stages complete (teardown → SPEC → scaffold) · Core campaign COMPLETE (2026-12-26)
+> Bench topic #9 · Light stages complete (teardown → SPEC → scaffold) · Core campaign COMPLETE · Closing stage COMPLETE (independent verification: 201,704 cells, 0 discrepancies) · Sealed export `exports/1.0.0-paper-data/` (2026-12-26)
 
 Every deployed agent system has an approval policy, chosen or not.
 This project measures approval/abstention **policies as first-class
@@ -109,6 +109,15 @@ sequenceDiagram
 Full record: [`results/stage-campaign/STAGE_CAMPAIGN.md`](results/stage-campaign/STAGE_CAMPAIGN.md)
 (oracle proof PASS after one scaffold defect was found by a
 mechanism probe and fixed; 7,680 hash-chained outcome records).
+Closing stage: an independent verifier (stdlib only, no imports
+from the campaign package) re-derived every published number by
+two paths — tables from the raw records, and every record from
+the frozen stream via a separately written mechanism —
+**201,704 cells, 0 discrepancies**
+([`results/stage-closing/VERIFICATION.md`](results/stage-closing/VERIFICATION.md)).
+Results summary: [`SUMMARY.md`](SUMMARY.md) · Sealed paper-data
+bundle: [`exports/1.0.0-paper-data/`](exports/1.0.0-paper-data/)
+(manifest-verified). Figures F1–F6: [`figures/`](figures/).
 
 Headlines, fresh reviewer: escalate-always is the harm floor
 (7/120 harms through, exchange 23.54 harm averted per 100
@@ -122,12 +131,16 @@ priced at exactly 0.00. The reviewer is a documented simulation
 (SPEC section 7), the project's central limitation; the human
 validation substudy (Q2) is Linh's decision and has not run.
 
-## Run the scaffold
+## Run it
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
-.venv/bin/python -m pytest          # 19 tests
-.venv/bin/python tools/freeze_stream.py   # must reproduce the frozen hashes
+.venv/bin/python -m pytest                    # 29 tests
+.venv/bin/python tools/freeze_stream.py       # must reproduce the frozen hashes
+.venv/bin/python tools/oracle_proof.py        # campaign gate (SPEC section 9)
+.venv/bin/python tools/run_campaign.py        # the frozen campaign
+.venv/bin/python tools/verify_closing.py      # independent verification (0 discrepancies)
+.venv/bin/python tools/make_figures.py        # F1-F6 from the verified tables
 ```
 
 ## Safety posture

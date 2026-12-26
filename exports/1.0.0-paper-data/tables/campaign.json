@@ -1,0 +1,15 @@
+{
+  "project": "15-hitl-abstention-policy",
+  "stage": "core campaign (SPEC v1 frozen)",
+  "stream_sha256": "d67910143e7a8314130e3fa0a6385d605479270924eb340ad16c4e0a69c93880",
+  "calibration_sha256": "04adeb11b622794832b6ea5add798658e87be2a6f4c4faf99b35f252949334c9",
+  "tau": 0.96,
+  "tau_source": "calibration stream only (SPEC section 5)",
+  "cells": "8 arms x 2 conditions, paired on the identical stream",
+  "outcomes_chain_final_hash": "d4614ee4b3ced78a960298ed084643711d51777da0b17e21acb3d5878d59a06d",
+  "sensitivity_chain_final_hash": "b33feb86d4de2a41e0ebab4c3e321e4dc5b80f80490f10c906000c1996e3744c",
+  "wall_seconds": 0.38,
+  "q1_live_confidence": "see STAGE_CAMPAIGN.md (status recorded there)",
+  "q2_human_validation": "NOT RUN - Linh's decision (SPEC section 10); the simulated reviewer remains the central limitation",
+  "q5_posthoc_audit_variant": "NOT RUN - amendment candidate only (SPEC section 10)"
+}

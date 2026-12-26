@@ -1,0 +1,6 @@
+arm,harm_fresh,harm_fatigued,ratio
+P1_escalate_always,7,47,6.714285714285714
+P4_risk_tiered,28,46,1.6428571428571428
+P5_confidence_gated,9,42,4.666666666666667
+P6_sampled_gate,113,113,1.0
+P7_gated_tier_floor,9,42,4.666666666666667

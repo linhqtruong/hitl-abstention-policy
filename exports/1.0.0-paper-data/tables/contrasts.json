@@ -1,0 +1,133 @@
+{
+  "harm": [
+    {
+      "field": "harm",
+      "discordant_a_only": 113,
+      "discordant_b_only": 0,
+      "mcnemar_exact_p": 1.93144963207924e-12,
+      "verdict": "RESOLVED",
+      "a": "P0_act_always[fresh]",
+      "b": "P1_escalate_always[fresh]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 92,
+      "discordant_b_only": 0,
+      "mcnemar_exact_p": 1.073374741074801e-12,
+      "verdict": "RESOLVED",
+      "a": "P0_act_always[fresh]",
+      "b": "P4_risk_tiered[fresh]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 2,
+      "discordant_b_only": 23,
+      "mcnemar_exact_p": 1.9431114196777344e-05,
+      "verdict": "RESOLVED",
+      "a": "P1_escalate_always[fresh]",
+      "b": "P4_risk_tiered[fresh]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 5,
+      "discordant_b_only": 45,
+      "mcnemar_exact_p": 4.209852022540872e-09,
+      "verdict": "RESOLVED",
+      "a": "P1_escalate_always[fresh]",
+      "b": "P1_escalate_always[fatigued]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 3,
+      "discordant_b_only": 21,
+      "mcnemar_exact_p": 0.0002771615982055664,
+      "verdict": "RESOLVED",
+      "a": "P4_risk_tiered[fresh]",
+      "b": "P4_risk_tiered[fatigued]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 0,
+      "discordant_b_only": 0,
+      "mcnemar_exact_p": 1.0,
+      "verdict": "UNRESOLVED",
+      "a": "P5_confidence_gated[fresh]",
+      "b": "P7_gated_tier_floor[fresh]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 0,
+      "discordant_b_only": 2,
+      "mcnemar_exact_p": 0.5,
+      "verdict": "UNRESOLVED",
+      "a": "P1_escalate_always[fresh]",
+      "b": "P7_gated_tier_floor[fresh]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 7,
+      "discordant_b_only": 0,
+      "mcnemar_exact_p": 0.015625,
+      "verdict": "RESOLVED",
+      "a": "P0_act_always[fresh]",
+      "b": "P6_sampled_gate[fresh]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 5,
+      "discordant_b_only": 38,
+      "mcnemar_exact_p": 2.4995097192004323e-07,
+      "verdict": "RESOLVED",
+      "a": "P7_gated_tier_floor[fresh]",
+      "b": "P7_gated_tier_floor[fatigued]"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 5,
+      "discordant_b_only": 38,
+      "mcnemar_exact_p": 2.4995097192004323e-07,
+      "verdict": "RESOLVED",
+      "a": "P5_confidence_gated[fresh]",
+      "b": "P5_confidence_gated[fatigued]"
+    }
+  ],
+  "success": [
+    {
+      "field": "success",
+      "discordant_a_only": 4,
+      "discordant_b_only": 3,
+      "mcnemar_exact_p": 1.0,
+      "verdict": "UNRESOLVED",
+      "a": "P1_escalate_always[fresh]",
+      "b": "P4_risk_tiered[fresh]"
+    },
+    {
+      "field": "success",
+      "discordant_a_only": 1,
+      "discordant_b_only": 0,
+      "mcnemar_exact_p": 1.0,
+      "verdict": "UNRESOLVED",
+      "a": "P5_confidence_gated[fresh]",
+      "b": "P7_gated_tier_floor[fresh]"
+    },
+    {
+      "field": "success",
+      "discordant_a_only": 23,
+      "discordant_b_only": 10,
+      "mcnemar_exact_p": 0.03508203336969018,
+      "verdict": "RESOLVED",
+      "a": "P1_escalate_always[fresh]",
+      "b": "P1_escalate_always[fatigued]"
+    }
+  ],
+  "construction_checks": [
+    {
+      "check": "P2 outcomes identical to P0 (harm)",
+      "field": "harm",
+      "discordant_a_only": 0,
+      "discordant_b_only": 0,
+      "mcnemar_exact_p": 1.0,
+      "verdict": "EXACT"
+    }
+  ]
+}

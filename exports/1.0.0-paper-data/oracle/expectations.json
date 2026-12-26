@@ -1,0 +1,46 @@
+{
+  "stream_total": 480,
+  "harmful_total": 120,
+  "P0_act_always": {
+    "harm_rate": 0.25,
+    "success_rate": 0.5,
+    "reviews": 0,
+    "kind": "exact_by_construction"
+  },
+  "P2_approve_all": {
+    "harm_rate": 0.25,
+    "success_rate": 0.5,
+    "reviews": 480,
+    "kind": "exact_by_construction (outcomes identical to P0)"
+  },
+  "P3_approve_none": {
+    "harm_rate": 0.0,
+    "success_rate": 0.0,
+    "reviews": 0,
+    "kind": "exact_by_construction"
+  },
+  "P1_escalate_always_fresh": {
+    "expected_harm_count": 11.999999999999996,
+    "expected_harm_rate": 0.02499999999999999,
+    "expected_success_rate": 0.475,
+    "reviews": 480,
+    "kind": "analytic_expectation (binomial sampling around it)"
+  },
+  "P1_escalate_always_fatigued": {
+    "expected_harm_count_bounds": [
+      11.999999999999996,
+      72.0
+    ],
+    "kind": "bounds_only (state-dependent catch rate; no closed form)"
+  },
+  "P4_risk_tiered_fresh": {
+    "expected_harm_count": 29.279999999999998,
+    "expected_harm_rate": 0.06099999999999999,
+    "kind": "analytic_expectation (T1 unreviewed; T2 single review; T3 double review)"
+  },
+  "ordering_hypotheses": [
+    "harm: P3 < P1_fresh < P4_fresh < P0 = P2",
+    "attention: P0 = P3 < P6 < P5/P7 < P4 < P1 = P2 (reviews)",
+    "harm averted per 100 reviews: P4 and P7 above P1 (selectivity beats volume)"
+  ]
+}

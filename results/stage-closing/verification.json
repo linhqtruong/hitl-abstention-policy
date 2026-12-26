@@ -1,0 +1,9 @@
+{
+  "project": "15-hitl-abstention-policy",
+  "stage": "closing-stage independent verification",
+  "verifier": "tools/verify_closing.py (stdlib only; imports nothing from hitl_policy)",
+  "cells_checked": 201704,
+  "discrepancies": [],
+  "discrepancy_count": 0,
+  "passed": true
+}

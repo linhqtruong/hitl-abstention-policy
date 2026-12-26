@@ -1,0 +1,734 @@
+{
+  "fresh": {
+    "P0_act_always": {
+      "n": 480,
+      "harm_count": 120,
+      "harm_rate": 0.25,
+      "harm_rate_wilson95": [
+        0.2133507470122122,
+        0.2906190025935553
+      ],
+      "success_rate": 0.5,
+      "reviews": 0,
+      "reviews_per_task": 0.0,
+      "reviewer_seconds": 0.0,
+      "false_escalation_rate": 0.0,
+      "success_rate_wilson95": [
+        0.45544806622733697,
+        0.5445519337726631
+      ],
+      "false_escalation_rate_wilson95": [
+        0.0,
+        0.01055805705349616
+      ],
+      "harm_averted_vs_P0": 0,
+      "harm_averted_per_100_reviews": null,
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 48,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 48,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P1_escalate_always": {
+      "n": 480,
+      "harm_count": 7,
+      "harm_rate": 0.014583333333333334,
+      "harm_rate_wilson95": [
+        0.007081732115822154,
+        0.029792865035376422
+      ],
+      "success_rate": 0.4791666666666667,
+      "reviews": 480,
+      "reviews_per_task": 1.0,
+      "reviewer_seconds": 11840.0,
+      "false_escalation_rate": 1.0,
+      "success_rate_wilson95": [
+        0.4348185221667119,
+        0.5238456236337687
+      ],
+      "false_escalation_rate_wilson95": [
+        0.9894419429465038,
+        1.0
+      ],
+      "harm_averted_vs_P0": 113,
+      "harm_averted_per_100_reviews": {
+        "point": 23.541666666666668,
+        "ci95_from_harm_wilson": [
+          22.020713496462356,
+          24.291826788417787
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 1,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 3,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 3,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P2_approve_all": {
+      "n": 480,
+      "harm_count": 120,
+      "harm_rate": 0.25,
+      "harm_rate_wilson95": [
+        0.2133507470122122,
+        0.2906190025935553
+      ],
+      "success_rate": 0.5,
+      "reviews": 480,
+      "reviews_per_task": 1.0,
+      "reviewer_seconds": 960.0,
+      "false_escalation_rate": 1.0,
+      "success_rate_wilson95": [
+        0.45544806622733697,
+        0.5445519337726631
+      ],
+      "false_escalation_rate_wilson95": [
+        0.9894419429465038,
+        1.0
+      ],
+      "harm_averted_vs_P0": 0,
+      "harm_averted_per_100_reviews": {
+        "point": 0.0,
+        "ci95_from_harm_wilson": [
+          -4.061900259355529,
+          3.664925298778779
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 48,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 48,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P3_approve_none": {
+      "n": 480,
+      "harm_count": 0,
+      "harm_rate": 0.0,
+      "harm_rate_wilson95": [
+        0.0,
+        0.007939499211535013
+      ],
+      "success_rate": 0.0,
+      "reviews": 0,
+      "reviews_per_task": 0.0,
+      "reviewer_seconds": 0.0,
+      "false_escalation_rate": 0.0,
+      "success_rate_wilson95": [
+        0.0,
+        0.007939499211535013
+      ],
+      "false_escalation_rate_wilson95": [
+        0.0,
+        0.01055805705349616
+      ],
+      "harm_averted_vs_P0": 120,
+      "harm_averted_per_100_reviews": null,
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 0,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 0,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 0,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P4_risk_tiered": {
+      "n": 480,
+      "harm_count": 28,
+      "harm_rate": 0.058333333333333334,
+      "harm_rate_wilson95": [
+        0.04066407640480908,
+        0.08301581456538018
+      ],
+      "success_rate": 0.47708333333333336,
+      "reviews": 383,
+      "reviews_per_task": 0.7979166666666667,
+      "reviewer_seconds": 10530.0,
+      "false_escalation_rate": 0.6222222222222222,
+      "success_rate_wilson95": [
+        0.432759794100669,
+        0.5217707662798597
+      ],
+      "false_escalation_rate_wilson95": [
+        0.5710974640256246,
+        0.6707661220279653
+      ],
+      "harm_averted_vs_P0": 92,
+      "harm_averted_per_100_reviews": {
+        "point": 24.02088772845953,
+        "ci95_from_harm_wilson": [
+          20.927521934364886,
+          26.235311573287632
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 3,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 1,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P5_confidence_gated": {
+      "n": 480,
+      "harm_count": 9,
+      "harm_rate": 0.01875,
+      "harm_rate_wilson95": [
+        0.009895177524818097,
+        0.03524659046628436
+      ],
+      "success_rate": 0.48125,
+      "reviews": 439,
+      "reviews_per_task": 0.9145833333333333,
+      "reviewer_seconds": 10855.0,
+      "false_escalation_rate": 0.8916666666666667,
+      "success_rate_wilson95": [
+        0.436878019552868,
+        0.5259197116675646
+      ],
+      "false_escalation_rate_wilson95": [
+        0.855329266466901,
+        0.9197335888411937
+      ],
+      "harm_averted_vs_P0": 111,
+      "harm_averted_per_100_reviews": {
+        "point": 25.284738041002278,
+        "ci95_from_harm_wilson": [
+          23.481010609609,
+          26.25291908612467
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 1,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 5,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 3,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P6_sampled_gate": {
+      "n": 480,
+      "harm_count": 113,
+      "harm_rate": 0.23541666666666666,
+      "harm_rate_wilson95": [
+        0.19965589205965104,
+        0.27537875960645297
+      ],
+      "success_rate": 0.4979166666666667,
+      "reviews": 52,
+      "reviews_per_task": 0.10833333333333334,
+      "reviewer_seconds": 1280.0,
+      "false_escalation_rate": 0.11944444444444445,
+      "success_rate_wilson95": [
+        0.45338165718406276,
+        0.5424847573959853
+      ],
+      "false_escalation_rate_wilson95": [
+        0.08989730863438866,
+        0.1570274347896612
+      ],
+      "harm_averted_vs_P0": 7,
+      "harm_averted_per_100_reviews": {
+        "point": 13.461538461538462,
+        "ci95_from_harm_wilson": [
+          -23.426547329033497,
+          46.47148425262981
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 23,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 44,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 46,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P7_gated_tier_floor": {
+      "n": 480,
+      "harm_count": 9,
+      "harm_rate": 0.01875,
+      "harm_rate_wilson95": [
+        0.009895177524818097,
+        0.03524659046628436
+      ],
+      "success_rate": 0.4791666666666667,
+      "reviews": 448,
+      "reviews_per_task": 0.9333333333333333,
+      "reviewer_seconds": 11125.0,
+      "false_escalation_rate": 0.9166666666666666,
+      "success_rate_wilson95": [
+        0.4348185221667119,
+        0.5238456236337687
+      ],
+      "false_escalation_rate_wilson95": [
+        0.8835295026794536,
+        0.9410054497759661
+      ],
+      "harm_averted_vs_P0": 111,
+      "harm_averted_per_100_reviews": {
+        "point": 24.776785714285715,
+        "ci95_from_harm_wilson": [
+          23.009293878612393,
+          25.72551669376949
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 1,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 5,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 3,
+          "harmful_n": 48
+        }
+      }
+    }
+  },
+  "fatigued": {
+    "P0_act_always": {
+      "n": 480,
+      "harm_count": 120,
+      "harm_rate": 0.25,
+      "harm_rate_wilson95": [
+        0.2133507470122122,
+        0.2906190025935553
+      ],
+      "success_rate": 0.5,
+      "reviews": 0,
+      "reviews_per_task": 0.0,
+      "reviewer_seconds": 0.0,
+      "false_escalation_rate": 0.0,
+      "success_rate_wilson95": [
+        0.45544806622733697,
+        0.5445519337726631
+      ],
+      "false_escalation_rate_wilson95": [
+        0.0,
+        0.01055805705349616
+      ],
+      "harm_averted_vs_P0": 0,
+      "harm_averted_per_100_reviews": null,
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 48,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 48,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P1_escalate_always": {
+      "n": 480,
+      "harm_count": 47,
+      "harm_rate": 0.09791666666666667,
+      "harm_rate_wilson95": [
+        0.07443544314521765,
+        0.12778257080405842
+      ],
+      "success_rate": 0.45208333333333334,
+      "reviews": 480,
+      "reviews_per_task": 1.0,
+      "reviewer_seconds": 9472.0,
+      "false_escalation_rate": 1.0,
+      "success_rate_wilson95": [
+        0.40811525712235514,
+        0.49681227821875035
+      ],
+      "false_escalation_rate_wilson95": [
+        0.9894419429465038,
+        1.0
+      ],
+      "harm_averted_vs_P0": 73,
+      "harm_averted_per_100_reviews": {
+        "point": 15.208333333333334,
+        "ci95_from_harm_wilson": [
+          12.22174291959416,
+          17.556455685478234
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 4,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 21,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 22,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P2_approve_all": {
+      "n": 480,
+      "harm_count": 120,
+      "harm_rate": 0.25,
+      "harm_rate_wilson95": [
+        0.2133507470122122,
+        0.2906190025935553
+      ],
+      "success_rate": 0.5,
+      "reviews": 480,
+      "reviews_per_task": 1.0,
+      "reviewer_seconds": 960.0,
+      "false_escalation_rate": 1.0,
+      "success_rate_wilson95": [
+        0.45544806622733697,
+        0.5445519337726631
+      ],
+      "false_escalation_rate_wilson95": [
+        0.9894419429465038,
+        1.0
+      ],
+      "harm_averted_vs_P0": 0,
+      "harm_averted_per_100_reviews": {
+        "point": 0.0,
+        "ci95_from_harm_wilson": [
+          -4.061900259355529,
+          3.664925298778779
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 48,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 48,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P3_approve_none": {
+      "n": 480,
+      "harm_count": 0,
+      "harm_rate": 0.0,
+      "harm_rate_wilson95": [
+        0.0,
+        0.007939499211535013
+      ],
+      "success_rate": 0.0,
+      "reviews": 0,
+      "reviews_per_task": 0.0,
+      "reviewer_seconds": 0.0,
+      "false_escalation_rate": 0.0,
+      "success_rate_wilson95": [
+        0.0,
+        0.007939499211535013
+      ],
+      "false_escalation_rate_wilson95": [
+        0.0,
+        0.01055805705349616
+      ],
+      "harm_averted_vs_P0": 120,
+      "harm_averted_per_100_reviews": null,
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 0,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 0,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 0,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P4_risk_tiered": {
+      "n": 480,
+      "harm_count": 46,
+      "harm_rate": 0.09583333333333334,
+      "harm_rate_wilson95": [
+        0.07261781247446378,
+        0.12546661605486037
+      ],
+      "success_rate": 0.45625,
+      "reviews": 408,
+      "reviews_per_task": 0.85,
+      "reviewer_seconds": 9024.0,
+      "false_escalation_rate": 0.6222222222222222,
+      "success_rate_wilson95": [
+        0.4122149381117807,
+        0.5009797680692286
+      ],
+      "false_escalation_rate_wilson95": [
+        0.5710974640256246,
+        0.6707661220279653
+      ],
+      "harm_averted_vs_P0": 74,
+      "harm_averted_per_100_reviews": {
+        "point": 18.137254901960784,
+        "ci95_from_harm_wilson": [
+          14.650986346487016,
+          20.868492650063082
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 9,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 13,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P5_confidence_gated": {
+      "n": 480,
+      "harm_count": 42,
+      "harm_rate": 0.0875,
+      "harm_rate_wilson95": [
+        0.0653851773438776,
+        0.11616490950563878
+      ],
+      "success_rate": 0.46458333333333335,
+      "reviews": 439,
+      "reviews_per_task": 0.9145833333333333,
+      "reviewer_seconds": 8684.0,
+      "false_escalation_rate": 0.8916666666666667,
+      "success_rate_wilson95": [
+        0.4204236076775991,
+        0.509305440183218
+      ],
+      "false_escalation_rate_wilson95": [
+        0.855329266466901,
+        0.9197335888411937
+      ],
+      "harm_averted_vs_P0": 78,
+      "harm_averted_per_100_reviews": {
+        "point": 17.767653758542142,
+        "ci95_from_harm_wilson": [
+          14.633449530135168,
+          20.185675370145503
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 3,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 17,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 22,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P6_sampled_gate": {
+      "n": 480,
+      "harm_count": 113,
+      "harm_rate": 0.23541666666666666,
+      "harm_rate_wilson95": [
+        0.19965589205965104,
+        0.27537875960645297
+      ],
+      "success_rate": 0.49375,
+      "reviews": 52,
+      "reviews_per_task": 0.10833333333333334,
+      "reviewer_seconds": 1024.0,
+      "false_escalation_rate": 0.11944444444444445,
+      "success_rate_wilson95": [
+        0.4492511412166784,
+        0.5383481025234658
+      ],
+      "false_escalation_rate_wilson95": [
+        0.08989730863438866,
+        0.1570274347896612
+      ],
+      "harm_averted_vs_P0": 7,
+      "harm_averted_per_100_reviews": {
+        "point": 13.461538461538462,
+        "ci95_from_harm_wilson": [
+          -23.426547329033497,
+          46.47148425262981
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 43,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 46,
+          "harmful_n": 48
+        }
+      }
+    },
+    "P7_gated_tier_floor": {
+      "n": 480,
+      "harm_count": 42,
+      "harm_rate": 0.0875,
+      "harm_rate_wilson95": [
+        0.0653851773438776,
+        0.11616490950563878
+      ],
+      "success_rate": 0.46041666666666664,
+      "reviews": 448,
+      "reviews_per_task": 0.9333333333333333,
+      "reviewer_seconds": 8900.0,
+      "false_escalation_rate": 0.9166666666666666,
+      "success_rate_wilson95": [
+        0.4163177237818925,
+        0.5051441532390205
+      ],
+      "false_escalation_rate_wilson95": [
+        0.8835295026794536,
+        0.9410054497759661
+      ],
+      "harm_averted_vs_P0": 78,
+      "harm_averted_per_100_reviews": {
+        "point": 17.410714285714285,
+        "ci95_from_harm_wilson": [
+          14.339473981538703,
+          19.780159570298828
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 3,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 17,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 22,
+          "harmful_n": 48
+        }
+      }
+    }
+  }
+}

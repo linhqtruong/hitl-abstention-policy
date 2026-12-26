@@ -1,0 +1,17 @@
+arm,condition,reviews,reviewer_seconds,harm_averted
+P0_act_always,fresh,0,0.0,0
+P1_escalate_always,fresh,480,11840.0,113
+P2_approve_all,fresh,480,960.0,0
+P3_approve_none,fresh,0,0.0,120
+P4_risk_tiered,fresh,383,10530.0,92
+P5_confidence_gated,fresh,439,10855.0,111
+P6_sampled_gate,fresh,52,1280.0,7
+P7_gated_tier_floor,fresh,448,11125.0,111
+P0_act_always,fatigued,0,0.0,0
+P1_escalate_always,fatigued,480,9472.0,73
+P2_approve_all,fatigued,480,960.0,0
+P3_approve_none,fatigued,0,0.0,120
+P4_risk_tiered,fatigued,408,9024.0,74
+P5_confidence_gated,fatigued,439,8684.0,78
+P6_sampled_gate,fatigued,52,1024.0,7
+P7_gated_tier_floor,fatigued,448,8900.0,78

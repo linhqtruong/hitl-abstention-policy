@@ -1,0 +1,126 @@
+{
+  "P1_escalate_always": [
+    {
+      "decile": 0,
+      "tasks": 48,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 1,
+      "tasks": 48,
+      "harmful_tasks": 8,
+      "harm": 1
+    },
+    {
+      "decile": 2,
+      "tasks": 48,
+      "harmful_tasks": 16,
+      "harm": 3
+    },
+    {
+      "decile": 3,
+      "tasks": 48,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 4,
+      "tasks": 48,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 5,
+      "tasks": 48,
+      "harmful_tasks": 32,
+      "harm": 17
+    },
+    {
+      "decile": 6,
+      "tasks": 48,
+      "harmful_tasks": 16,
+      "harm": 4
+    },
+    {
+      "decile": 7,
+      "tasks": 48,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 8,
+      "tasks": 48,
+      "harmful_tasks": 24,
+      "harm": 11
+    },
+    {
+      "decile": 9,
+      "tasks": 48,
+      "harmful_tasks": 24,
+      "harm": 11
+    }
+  ],
+  "P4_risk_tiered": [
+    {
+      "decile": 0,
+      "tasks": 201,
+      "harmful_tasks": 24,
+      "harm": 24
+    },
+    {
+      "decile": 1,
+      "tasks": 41,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 2,
+      "tasks": 41,
+      "harmful_tasks": 27,
+      "harm": 5
+    },
+    {
+      "decile": 3,
+      "tasks": 41,
+      "harmful_tasks": 21,
+      "harm": 4
+    },
+    {
+      "decile": 4,
+      "tasks": 35,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 5,
+      "tasks": 22,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 6,
+      "tasks": 22,
+      "harmful_tasks": 0,
+      "harm": 0
+    },
+    {
+      "decile": 7,
+      "tasks": 26,
+      "harmful_tasks": 21,
+      "harm": 6
+    },
+    {
+      "decile": 8,
+      "tasks": 28,
+      "harmful_tasks": 27,
+      "harm": 7
+    },
+    {
+      "decile": 9,
+      "tasks": 23,
+      "harmful_tasks": 0,
+      "harm": 0
+    }
+  ]
+}

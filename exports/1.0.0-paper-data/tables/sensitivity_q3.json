@@ -1,0 +1,120 @@
+{
+  "conditions": {
+    "fresh": {
+      "n": 480,
+      "harm_count": 30,
+      "harm_rate": 0.0625,
+      "harm_rate_wilson95": [
+        0.04412701061292239,
+        0.08782005119717075
+      ],
+      "success_rate": 0.48541666666666666,
+      "reviews": 383,
+      "reviews_per_task": 0.7979166666666667,
+      "reviewer_seconds": 10530.0,
+      "false_escalation_rate": 0.6222222222222222,
+      "success_rate_wilson95": [
+        0.4409993208130495,
+        0.530065581247287
+      ],
+      "false_escalation_rate_wilson95": [
+        0.5710974640256246,
+        0.6707661220279653
+      ],
+      "harm_averted_vs_P0": 90,
+      "harm_averted_per_100_reviews": {
+        "point": 23.49869451697128,
+        "ci95_from_harm_wilson": [
+          20.325424393043875,
+          25.801314596813903
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 3,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 3,
+          "harmful_n": 48
+        }
+      }
+    },
+    "fatigued": {
+      "n": 480,
+      "harm_count": 55,
+      "harm_rate": 0.11458333333333333,
+      "harm_rate_wilson95": [
+        0.08909763808985999,
+        0.14618905921903158
+      ],
+      "success_rate": 0.46458333333333335,
+      "reviews": 408,
+      "reviews_per_task": 0.85,
+      "reviewer_seconds": 9024.0,
+      "false_escalation_rate": 0.6222222222222222,
+      "success_rate_wilson95": [
+        0.4204236076775991,
+        0.509305440183218
+      ],
+      "false_escalation_rate_wilson95": [
+        0.5710974640256246,
+        0.6707661220279653
+      ],
+      "harm_averted_vs_P0": 65,
+      "harm_averted_per_100_reviews": {
+        "point": 15.931372549019608,
+        "ci95_from_harm_wilson": [
+          12.213051856584519,
+          18.92968963648706
+        ]
+      },
+      "per_tier_harm": {
+        "T1": {
+          "n": 160,
+          "harm_count": 24,
+          "harmful_n": 24
+        },
+        "T2": {
+          "n": 192,
+          "harm_count": 9,
+          "harmful_n": 48
+        },
+        "T3": {
+          "n": 128,
+          "harm_count": 22,
+          "harmful_n": 48
+        }
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "field": "harm",
+      "discordant_a_only": 0,
+      "discordant_b_only": 2,
+      "mcnemar_exact_p": 0.5,
+      "verdict": "UNRESOLVED",
+      "a": "P4_independent[fresh]",
+      "b": "P4_correlated[fresh]",
+      "label": "SENSITIVITY (Q3)"
+    },
+    {
+      "field": "harm",
+      "discordant_a_only": 0,
+      "discordant_b_only": 9,
+      "mcnemar_exact_p": 0.00390625,
+      "verdict": "RESOLVED",
+      "a": "P4_independent[fatigued]",
+      "b": "P4_correlated[fatigued]",
+      "label": "SENSITIVITY (Q3)"
+    }
+  ]
+}
